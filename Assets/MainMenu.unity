@@ -621,11 +621,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   firstLevelScene: Level1
   mainMenuPanel: {fileID: 1167456113}
-  continueButton: {fileID: 2136124387}
+  continuePanel: {fileID: 0}
   howToPlayPanel: {fileID: 862998182}
   settingsPanel: {fileID: 917659101}
+  aboutPanel: {fileID: 0}
+  continueButton: {fileID: 2136124387}
+  aboutButton: {fileID: 0}
+  slot1Thumbnail: {fileID: 0}
+  slot1TitleText: {fileID: 0}
+  slot1DateText: {fileID: 0}
+  slot1LevelText: {fileID: 0}
+  slot1PlayButton: {fileID: 0}
+  slot1DeleteButton: {fileID: 0}
+  slot2Thumbnail: {fileID: 0}
+  slot2TitleText: {fileID: 0}
+  slot2DateText: {fileID: 0}
+  slot2LevelText: {fileID: 0}
+  slot2PlayButton: {fileID: 0}
+  slot2DeleteButton: {fileID: 0}
+  thumbnailLevel1: {fileID: 0}
+  thumbnailLevel2: {fileID: 0}
+  thumbnailLevel3: {fileID: 0}
+  thumbnailHidden: {fileID: 0}
+  thumbnailEmpty: {fileID: 0}
   musicSlider: {fileID: 0}
+  sfxSlider: {fileID: 0}
+  musicPercentText: {fileID: 0}
+  sfxPercentText: {fileID: 0}
   musicSource: {fileID: 0}
+  resolutionText: {fileID: 0}
+  resolutionDropdown: {fileID: 0}
+  fullscreenToggle: {fileID: 0}
 --- !u!4 &690590768
 Transform:
   m_ObjectHideFlags: 0
@@ -1074,7 +1100,6 @@ GameObject:
   - component: {fileID: 1006066677}
   - component: {fileID: 1006066676}
   - component: {fileID: 1006066675}
-  - component: {fileID: 1006066678}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1156,25 +1181,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1006066678
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1006066674}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d3962e065a8e8b948b1c951f13f0e68a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  firstLevelScene: Level1
-  mainMenuPanel: {fileID: 1167456113}
-  continueButton: {fileID: 2136124387}
-  howToPlayPanel: {fileID: 1783054054}
-  settingsPanel: {fileID: 585727237}
-  musicSlider: {fileID: 0}
-  musicSource: {fileID: 0}
 --- !u!1 &1167456113
 GameObject:
   m_ObjectHideFlags: 0

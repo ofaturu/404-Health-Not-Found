@@ -1,5 +1,8 @@
+
 using UnityEngine;
 
+[DefaultExecutionOrder(-100)]
+[RequireComponent(typeof(Rigidbody2D))]
 public class MovingPlatform : MonoBehaviour
 {
     [Header("Movement Points")]
@@ -11,66 +14,88 @@ public class MovingPlatform : MonoBehaviour
     [SerializeField] private float moveSpeed = 2f;
     [SerializeField] private float waitAtPoint = 0.5f;
 
-    // Dibaca oleh PlayerController untuk membawa pemain bersama platform.
     public Vector3 PlatformDelta { get; private set; }
 
-    private Vector3 positionA;
-    private Vector3 positionB;
-    private Vector3 targetPosition;
+    private Rigidbody2D rb;
+
+    private Vector2 positionA;
+    private Vector2 positionB;
+    private Vector2 targetPosition;
+
     private float waitTimer;
     private bool movingToB = true;
 
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
     private void Start()
     {
-        positionA = pointA != null ? pointA.position : transform.position;
+        positionA = pointA != null
+            ? pointA.position
+            : rb.position;
+
         positionB = pointB != null
             ? pointB.position
-            : positionA + (Vector3)moveOffset;
+            : positionA + moveOffset;
 
-        transform.position = positionA;
+        rb.position = positionA;
+
         targetPosition = positionB;
         PlatformDelta = Vector3.zero;
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
-        Vector3 previousPosition = transform.position;
+        Vector2 previousPosition = rb.position;
+        Vector2 nextPosition = previousPosition;
 
         if (waitTimer > 0f)
         {
-            waitTimer -= Time.deltaTime;
+            waitTimer -= Time.fixedDeltaTime;
         }
         else
         {
-            transform.position = Vector3.MoveTowards(
-                transform.position,
+            nextPosition = Vector2.MoveTowards(
+                previousPosition,
                 targetPosition,
-                moveSpeed * Time.deltaTime
+                moveSpeed * Time.fixedDeltaTime
             );
 
-            if (Vector3.Distance(transform.position, targetPosition) <= 0.001f)
+            if (Vector2.Distance(nextPosition, targetPosition) <= 0.001f)
             {
-                transform.position = targetPosition;
+                nextPosition = targetPosition;
+
                 waitTimer = waitAtPoint;
 
                 movingToB = !movingToB;
-                targetPosition = movingToB ? positionB : positionA;
+
+                targetPosition = movingToB
+                    ? positionB
+                    : positionA;
             }
         }
 
-        // Selisih posisi per frame. PlayerController membaca nilai ini
-        // pada LateUpdate agar pemain ikut bergerak bersama platform.
-        PlatformDelta = transform.position - previousPosition;
+        // Hitung perpindahan platform pada physics timestep.
+        PlatformDelta = nextPosition - previousPosition;
+
+        // Gerakkan Rigidbody2D platform.
+        rb.MovePosition(nextPosition);
     }
 
     private void OnDrawGizmosSelected()
     {
-        Vector3 a = pointA != null ? pointA.position : transform.position;
+        Vector3 a = pointA != null
+            ? pointA.position
+            : transform.position;
+
         Vector3 b = pointB != null
             ? pointB.position
             : a + (Vector3)moveOffset;
 
         Gizmos.color = Color.yellow;
+
         Gizmos.DrawLine(a, b);
         Gizmos.DrawWireSphere(a, 0.12f);
         Gizmos.DrawWireSphere(b, 0.12f);

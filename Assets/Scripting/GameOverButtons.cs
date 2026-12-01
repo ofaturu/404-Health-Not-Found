@@ -9,6 +9,7 @@ public class GameOverButtons : MonoBehaviour
     // Memulai ulang level yang sedang dimainkan
     public void RetryLevel()
     {
+        AudioManager.Instance?.PlayClick();
         Time.timeScale = 1f;
 
         string currentScene =
@@ -20,6 +21,7 @@ public class GameOverButtons : MonoBehaviour
     // Kembali ke menu utama
     public void GoToMainMenu()
     {
+        AudioManager.Instance?.PlayBack();
         Time.timeScale = 1f;
 
         SceneManager.LoadScene(mainMenuSceneName);

@@ -53,5 +53,6 @@ public class PlayerAttack : MonoBehaviour
 
         // Jalankan animasi serangan.
         animator.SetTrigger(attackTrigger);
+        AudioManager.Instance?.PlayLaptopThrow();
     }
 }

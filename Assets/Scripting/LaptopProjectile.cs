@@ -27,7 +27,7 @@ public class LaptopProjectile : MonoBehaviour
         if (rb != null)
         {
             rb.gravityScale = 0f;
-            rb.velocity = direction * speed;
+            rb.linearVelocity = direction * speed;
         }
     }
 

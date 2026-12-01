@@ -39,12 +39,15 @@ public class PlayerHealth : MonoBehaviour
 
         UpdateHealthUI();
 
+        AudioManager.Instance?.PlayDamage();
+
         Debug.Log("Milo menerima damage: " + damage
             + " | HP: " + currentHealth + "/" + maxHealth);
 
         if (IsDead)
         {
             Debug.Log("MILO KEHABISAN HP!");
+            AudioManager.Instance?.PlayDeath();
             OnDeath?.Invoke();
         }
     }

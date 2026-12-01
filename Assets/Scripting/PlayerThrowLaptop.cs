@@ -43,6 +43,8 @@ public class PlayerThrowLaptop : MonoBehaviour
 
         nextThrowTime = Time.time + throwCooldown;
 
+        AudioManager.Instance?.PlayLaptopThrow();
+
         if (animator != null)
         {
             animator.SetTrigger("ThrowLaptop");

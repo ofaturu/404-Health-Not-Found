@@ -38,7 +38,12 @@ public class PlayerController : MonoBehaviour
     // MOVING PLATFORM
     // ==========================================
 
-    private MovingPlatform currentPlatform;
+    [Header("Moving Platform")]
+    [SerializeField] private string movingPlatformTag = "MovingPlatform";
+
+    private Transform currentPlatform;
+    private Vector3 lastPlatformPosition;
+
     private bool isStandingOnMovingPlatform;
 
 
@@ -108,8 +113,8 @@ public class PlayerController : MonoBehaviour
             Input.GetButtonDown("Jump") &&
             isTouchingGround)
         {
-            mc.velocity = new Vector2(
-                mc.velocity.x,
+            mc.linearVelocity = new Vector2(
+                mc.linearVelocity.x,
                 jumpSpeed
             );
 
@@ -119,6 +124,8 @@ public class PlayerController : MonoBehaviour
             isStandingOnMovingPlatform = false;
 
             isTouchingGround = false;
+
+            AudioManager.Instance?.PlayJump();
         }
 
 
@@ -162,33 +169,40 @@ public class PlayerController : MonoBehaviour
             ? direction * speed
             : 0f;
 
-        mc.velocity = new Vector2(
-            horizontalVelocity,
-            mc.velocity.y
-        );
-    }
 
-
-    // ==========================================
-    // MOVING PLATFORM FOLLOW
-    // ==========================================
-
-    private void LateUpdate()
-    {
-        if (mc == null)
-            return;
+        // ======================================
+        // FOLLOW MOVING PLATFORM
+        // ======================================
 
         if (currentPlatform != null &&
-            isStandingOnMovingPlatform &&
-            isTouchingGround)
+            isStandingOnMovingPlatform)
         {
-            Vector3 delta = currentPlatform.PlatformDelta;
+            Vector3 currentPosition = currentPlatform.position;
 
-            mc.position += new Vector2(
-                delta.x,
-                delta.y
-            );
+            Vector3 platformDelta =
+                currentPosition - lastPlatformPosition;
+
+            // Move player according to platform movement.
+            if (platformDelta.sqrMagnitude > 0f)
+            {
+                mc.position += new Vector2(
+                    platformDelta.x,
+                    platformDelta.y
+                );
+            }
+
+            lastPlatformPosition = currentPosition;
         }
+
+
+        // ======================================
+        // PLAYER MOVEMENT
+        // ======================================
+
+        mc.linearVelocity = new Vector2(
+            horizontalVelocity,
+            mc.linearVelocity.y
+        );
     }
 
 
@@ -203,13 +217,35 @@ public class PlayerController : MonoBehaviour
 
         playerAnimation.SetFloat(
             "Speed",
-            Mathf.Abs(mc.velocity.x)
+            Mathf.Abs(mc.linearVelocity.x)
         );
 
         playerAnimation.SetBool(
             "OnGround",
             isTouchingGround
         );
+    }
+
+
+    // ==========================================
+    // FIND MOVING PLATFORM
+    // ==========================================
+
+    private Transform FindMovingPlatform(Transform target)
+    {
+        Transform current = target;
+
+        while (current != null)
+        {
+            if (current.CompareTag(movingPlatformTag))
+            {
+                return current;
+            }
+
+            current = current.parent;
+        }
+
+        return null;
     }
 
 
@@ -239,8 +275,8 @@ public class PlayerController : MonoBehaviour
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        MovingPlatform platform =
-            collision.gameObject.GetComponentInParent<MovingPlatform>();
+        Transform platform =
+            FindMovingPlatform(collision.collider.transform);
 
         if (platform != null && currentPlatform == platform)
         {
@@ -257,18 +293,23 @@ public class PlayerController : MonoBehaviour
 
     private void CheckMovingPlatform(Collision2D collision)
     {
-        MovingPlatform platform =
-            collision.gameObject.GetComponentInParent<MovingPlatform>();
+        Transform platform =
+            FindMovingPlatform(collision.collider.transform);
 
         if (platform == null)
             return;
 
         foreach (ContactPoint2D contact in collision.contacts)
         {
-            // Detect contact from the upper surface.
+            // Detect contact from upper surface.
             if (contact.normal.y > 0.5f)
             {
-                currentPlatform = platform;
+                if (currentPlatform != platform)
+                {
+                    currentPlatform = platform;
+
+                    lastPlatformPosition = platform.position;
+                }
 
                 isStandingOnMovingPlatform = true;
 
@@ -307,7 +348,7 @@ public class PlayerController : MonoBehaviour
 
         if (mc != null)
         {
-            mc.velocity = Vector2.zero;
+            mc.linearVelocity = Vector2.zero;
 
             mc.angularVelocity = 0f;
 
