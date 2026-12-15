@@ -100,7 +100,7 @@ public class KeyCollectible : MonoBehaviour
             interactionUI.SetActive(false);
         }
 
-        AudioManager.Instance?.PlayPickup();
+        AudioManager.Instance?.PlayKeyCollect();
 
         Debug.Log(
             "Berhasil mengambil " + keyID +

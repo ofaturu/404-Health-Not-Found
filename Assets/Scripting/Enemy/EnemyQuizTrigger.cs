@@ -87,6 +87,7 @@ public class EnemyQuizTrigger : MonoBehaviour
         }
 
         onEnemyDefeated?.Invoke();
+        AudioManager.Instance?.PlayEnemyDefeat();
 
         if (animator != null && animator.isActiveAndEnabled)
         {

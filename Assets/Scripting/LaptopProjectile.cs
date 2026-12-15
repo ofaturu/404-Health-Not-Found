@@ -59,6 +59,7 @@ public class LaptopProjectile : MonoBehaviour
 
         if (enemy != null)
         {
+            AudioManager.Instance?.PlayEnemyHit();
             enemy.TakeDamage(damage);
             Destroy(gameObject);
         }

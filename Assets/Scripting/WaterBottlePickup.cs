@@ -83,7 +83,7 @@ public class WaterBottlePickup : MonoBehaviour
 
         Destroy(nearbyBottle.gameObject);
 
-        AudioManager.Instance?.PlayPickup();
+        AudioManager.Instance?.PlayWaterCheckpoint();
 
         nearbyBottle = null;
         bottleCollected = true;

@@ -48,9 +48,15 @@ public class IntroDialogue : MonoBehaviour
         dialogueText.text = "";
 
         // Menampilkan teks satu karakter demi satu karakter.
+        int charIndex = 0;
         foreach (char letter in introMessage)
         {
             dialogueText.text += letter;
+            if (!char.IsWhiteSpace(letter) && charIndex % 2 == 0)
+            {
+                AudioManager.Instance?.PlayDialogueBlip();
+            }
+            charIndex++;
 
             yield return new WaitForSeconds(typingSpeed);
         }

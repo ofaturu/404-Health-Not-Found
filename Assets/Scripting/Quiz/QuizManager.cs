@@ -121,6 +121,9 @@ public class QuizManager : MonoBehaviour
 
         encounterPanel.SetActive(true);
 
+        AudioManager.Instance?.PlayQuizStart();
+        AudioManager.Instance?.PlayQuizMusic();
+
         currentQuestion = GetRandomQuestion(bank);
 
         if (currentQuestion == null)
@@ -234,6 +237,8 @@ public class QuizManager : MonoBehaviour
     {
         isCompleting = true;
 
+        AudioManager.Instance?.PlayQuizCorrect();
+
         if (feedbackText != null)
         {
             feedbackText.gameObject.SetActive(true);
@@ -260,6 +265,8 @@ public class QuizManager : MonoBehaviour
 
     private void WrongAnswer()
     {
+        AudioManager.Instance?.PlayQuizWrong();
+
         if (feedbackText != null)
         {
             feedbackText.gameObject.SetActive(true);
@@ -362,6 +369,11 @@ public class QuizManager : MonoBehaviour
         quizActive = false;
         isCompleting = false;
         damageAlreadyApplied = false;
+
+        if (playerHealth == null || !playerHealth.IsDead)
+        {
+            AudioManager.Instance?.RestoreLevelMusic();
+        }
 
         Debug.Log("Encounter selesai! Milo bisa bergerak kembali.");
     }

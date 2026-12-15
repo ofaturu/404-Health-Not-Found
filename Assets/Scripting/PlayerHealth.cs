@@ -48,6 +48,7 @@ public class PlayerHealth : MonoBehaviour
         {
             Debug.Log("MILO KEHABISAN HP!");
             AudioManager.Instance?.PlayDeath();
+            AudioManager.Instance?.PlayGameOverMusic();
             OnDeath?.Invoke();
         }
     }

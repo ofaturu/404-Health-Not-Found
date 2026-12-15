@@ -80,6 +80,8 @@ public class SlimeEncounter : MonoBehaviour
         if (quizPanel != null)
         {
             quizPanel.SetActive(true);
+            AudioManager.Instance?.PlayQuizStart();
+            AudioManager.Instance?.PlayQuizMusic();
         }
         else
         {
@@ -98,6 +100,10 @@ public class SlimeEncounter : MonoBehaviour
             return;
 
         encounterFinished = true;
+
+        AudioManager.Instance?.PlayQuizCorrect();
+        AudioManager.Instance?.PlayEnemyDefeat();
+        AudioManager.Instance?.RestoreLevelMusic();
 
         if (quizPanel != null)
             quizPanel.SetActive(false);
@@ -139,6 +145,9 @@ public class SlimeEncounter : MonoBehaviour
             return;
 
         encounterFinished = true;
+
+        AudioManager.Instance?.PlayQuizWrong();
+        AudioManager.Instance?.PlayGameOverMusic();
 
         if (quizPanel != null)
             quizPanel.SetActive(false);

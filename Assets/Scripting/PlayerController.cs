@@ -32,6 +32,10 @@ public class PlayerController : MonoBehaviour
     public LayerMask groundLayer;
 
     private bool isTouchingGround;
+    private bool wasTouchingGround;
+    private bool groundStateInitialized;
+    private float footstepTimer;
+    [SerializeField] private float footstepInterval = 0.28f;
 
 
     // ==========================================
@@ -106,6 +110,34 @@ public class PlayerController : MonoBehaviour
 
         isTouchingGround =
             groundDetected || isStandingOnMovingPlatform;
+
+        if (!groundStateInitialized)
+        {
+            wasTouchingGround = isTouchingGround;
+            groundStateInitialized = true;
+        }
+        else
+        {
+            if (!wasTouchingGround && isTouchingGround && mc.linearVelocity.y <= 0.5f)
+            {
+                AudioManager.Instance?.PlayLand();
+            }
+            wasTouchingGround = isTouchingGround;
+        }
+
+        if (canMove && isTouchingGround && Mathf.Abs(direction) > 0.1f)
+        {
+            footstepTimer -= Time.deltaTime;
+            if (footstepTimer <= 0f)
+            {
+                AudioManager.Instance?.PlayFootstep();
+                footstepTimer = footstepInterval;
+            }
+        }
+        else
+        {
+            footstepTimer = 0f;
+        }
 
 
         // Jump
@@ -360,6 +392,7 @@ public class PlayerController : MonoBehaviour
         }
 
         Debug.Log("Player Respawned!");
+        AudioManager.Instance?.PlayRespawn();
     }
 
 

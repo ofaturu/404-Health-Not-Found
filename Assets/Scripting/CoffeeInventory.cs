@@ -46,6 +46,7 @@ public class CoffeeInventory : MonoBehaviour
             return;
 
         playerHealth.Heal(healAmount);
+        AudioManager.Instance?.PlayCoffeeHeal();
 
         coffeeCount--;
 
@@ -60,6 +61,7 @@ public class CoffeeInventory : MonoBehaviour
             return;
 
         coffeeCount += amount;
+        AudioManager.Instance?.PlayPickup();
         UpdateUI();
     }
 

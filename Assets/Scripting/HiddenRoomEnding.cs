@@ -55,6 +55,7 @@ public class HiddenRoomEnding : MonoBehaviour
         if (revelationPanel != null)
         {
             revelationPanel.SetActive(true);
+            AudioManager.Instance?.PlayEndingWake();
         }
 
         if (systemTitle != null)

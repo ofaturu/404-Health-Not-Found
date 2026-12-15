@@ -41,6 +41,7 @@ public class EnemyHealth : MonoBehaviour
 
         isDead = true;
 
+        AudioManager.Instance?.PlayEnemyDefeat();
         Debug.Log(gameObject.name + " mati!");
 
         if (destroyOnDeath)

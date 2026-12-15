@@ -53,10 +53,12 @@ public class SecretPortal : MonoBehaviour
         {
             if (collectedKeys >= requiredKeys)
             {
+                AudioManager.Instance?.PlayPortalEnter();
                 SceneManager.LoadScene(hiddenSceneName);
             }
             else
             {
+                AudioManager.Instance?.PlayPortalLocked();
                 Debug.Log(
                     "Portal terkunci. Kumpulkan " +
                     requiredKeys + " kunci terlebih dahulu."

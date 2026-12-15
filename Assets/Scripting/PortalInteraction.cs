@@ -34,6 +34,7 @@ public class PortalInteraction : MonoBehaviour
 
         if (Input.GetKeyDown(interactionKey))
         {
+            AudioManager.Instance?.PlayPortalEnter();
             SceneManager.LoadScene(nextSceneName);
         }
     }

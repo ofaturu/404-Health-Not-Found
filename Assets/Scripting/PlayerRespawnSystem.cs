@@ -87,6 +87,7 @@ public class PlayerRespawnSystem : MonoBehaviour
         }
 
         StartCoroutine(BlinkEffect());
+        AudioManager.Instance?.PlayRespawn();
 
         Debug.Log(checkpointActivated
             ? "Milo respawn ke Checkpoint 1."

@@ -21,6 +21,7 @@ public class DialogueManager : MonoBehaviour
     public void StartDialogue()
     {
         dialogPanel.SetActive(true);
+        AudioManager.Instance?.PlayPanelOpen();
 
         characterNameText.text = "Dokter Maya";
         dialogueText.text =
@@ -41,6 +42,7 @@ public class DialogueManager : MonoBehaviour
 
     private void HealthyResponse()
     {
+        AudioManager.Instance?.PlayClick();
         dialogueText.text =
             "Bagus! Tetap jaga pola hidup sehat.";
 
@@ -49,6 +51,7 @@ public class DialogueManager : MonoBehaviour
 
     private void UnhealthyResponse()
     {
+        AudioManager.Instance?.PlayClick();
         dialogueText.text =
             "Baik, Raka. Mari kita periksa keadaanmu.";
 
@@ -63,6 +66,7 @@ public class DialogueManager : MonoBehaviour
 
     public void CloseDialogue()
     {
+        AudioManager.Instance?.PlayBack();
         dialogPanel.SetActive(false);
     }
 }

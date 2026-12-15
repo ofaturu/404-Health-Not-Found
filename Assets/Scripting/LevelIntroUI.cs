@@ -37,6 +37,7 @@ public class LevelIntroUI : MonoBehaviour
         descriptionText.text = levelDescription;
 
         introPanel.SetActive(true);
+        AudioManager.Instance?.PlayPanelOpen();
 
         yield return new WaitForSeconds(displayDuration);
 

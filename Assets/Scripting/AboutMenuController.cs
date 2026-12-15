@@ -9,18 +9,18 @@ public class AboutMenuController : MonoBehaviour
     // ==========================================
 
     [Header("1. Header")]
-    [SerializeField] private string headerTitle = "ABOUT";
     [SerializeField] private string gameTitle = "404 – HEALTH NOT FOUND";
+    [SerializeField] private string gameSubtitle = "2D Pixel Art Platformer";
 
     [Header("2. About The Game")]
     [TextArea(3, 6)]
     [SerializeField] private string aboutTheGame =
-        "Game platformer pixel art tentang mahasiswa yang terlalu fokus pada tugas dan kehidupan akademik hingga mengabaikan kesehatan fisik dan mentalnya. Pemain menghadapi rintangan, musuh, dan situasi yang merepresentasikan konsekuensi dari mengabaikan keseimbangan hidup.";
+        "Game platformer pixel art tentang Milo, mahasiswa yang terlalu larut dalam tugas dan tuntutan akademik hingga mengabaikan kesehatan fisik serta mentalnya. Pemain menghadapi rintangan, musuh, dan kuis yang mencerminkan pentingnya keseimbangan hidup.";
 
     [Header("3. Story")]
     [TextArea(3, 6)]
     [SerializeField] private string story =
-        "Milo, seorang mahasiswa yang tenggelam dalam deadline dan tuntutan akademik, mendapati dirinya terjebak dalam dunia surealis digital ketika kesehatannya mencapai titik kritis. Untuk kembali ke dunia nyata, ia harus memulihkan kesadarannya, mengumpulkan petunjuk, dan menghadapi bahaya yang mencerminkan burnout akademiknya.";
+        "Ketika kondisi kesehatannya mencapai titik kritis akibat deadline dan burnout, Milo terjebak di dunia simulasi digital. Untuk kembali ke dunia nyata, ia harus mengumpulkan 3 kunci kesadaran (Flashdisk), menjaga energi, dan menaklukkan manifestasi kelelahan akademiknya.";
 
     [Header("4. Developer / Creator")]
     [SerializeField] private string developer = "Fatchur & Team";
@@ -28,14 +28,14 @@ public class AboutMenuController : MonoBehaviour
     [Header("5. Made With")]
     [TextArea(2, 5)]
     [SerializeField] private string madeWith =
-        "Engine: Unity 2022.3 LTS\nLanguage: C#\nArt: 2D Pixel Art Assets\nAudio: Procedural 8-bit & Chiptune WAV Synthesis";
+        "Engine: Unity 2022.3 LTS (C#)\nArt: 2D Pixel Art Assets\nAudio: Procedural 8-bit & Chiptune WAV Synthesis";
 
     [Header("6. Version & Credits")]
     [SerializeField] private string version = "Version 1.0.0";
 
     [TextArea(3, 6)]
     [SerializeField] private string credits =
-        "Special Thanks:\n- Dosen Pembimbing & Rekan Tim\n- Komunitas Indie Game Developer\n- Pixel Art Asset Creators (Dungeon, Winter, Fonts)";
+        "- Dosen Pembimbing & Rekan Tim\n- Komunitas Indie Game Developer\n- Pixel Art & Font Asset Creators (Dungeon, Winter, Thaleah)";
 
 
     // ==========================================
@@ -88,8 +88,8 @@ public class AboutMenuController : MonoBehaviour
             // Vertical Layout Group ensures items are stacked neatly with generous margins
             VerticalLayoutGroup vlg = contentRt.GetComponent<VerticalLayoutGroup>();
             if (vlg == null) vlg = contentRt.gameObject.AddComponent<VerticalLayoutGroup>();
-            vlg.padding = new RectOffset(24, 24, 16, 28); // Generous padding from wooden frame
-            vlg.spacing = 16;
+            vlg.padding = new RectOffset(18, 22, 8, 16);
+            vlg.spacing = 12;
             vlg.childAlignment = TextAnchor.UpperLeft;
             vlg.childControlWidth = true;
             vlg.childControlHeight = true;
@@ -110,49 +110,49 @@ public class AboutMenuController : MonoBehaviour
 
         if (headerText != null)
         {
-            headerText.text = $"<b>{headerTitle}</b>\n<size=85%>{gameTitle}</size>";
+            headerText.text = $"<b>{gameTitle}</b>\n<size=78%>{gameSubtitle}</size>";
             headerText.color = darkBrown;
-            headerText.fontSize = 24;
+            headerText.fontSize = 20;
             headerText.alignment = TextAlignmentOptions.Center;
         }
 
         if (aboutText != null)
         {
-            aboutText.text = $"<size=115%><b>ABOUT THE GAME</b></size>\n{aboutTheGame}";
+            aboutText.text = $"<size=110%><b>ABOUT THE GAME</b></size>\n{aboutTheGame}";
             aboutText.color = darkBrown;
-            aboutText.fontSize = 18;
+            aboutText.fontSize = 15;
             aboutText.alignment = TextAlignmentOptions.Left;
         }
 
         if (storyText != null)
         {
-            storyText.text = $"<size=115%><b>STORY</b></size>\n{story}";
+            storyText.text = $"<size=110%><b>STORY</b></size>\n{story}";
             storyText.color = darkBrown;
-            storyText.fontSize = 18;
+            storyText.fontSize = 15;
             storyText.alignment = TextAlignmentOptions.Left;
         }
 
         if (developerText != null)
         {
-            developerText.text = $"<size=115%><b>DEVELOPER / CREATOR</b></size>\n{developer}";
+            developerText.text = $"<size=110%><b>DEVELOPER / CREATOR</b></size>\n{developer}";
             developerText.color = darkBrown;
-            developerText.fontSize = 18;
+            developerText.fontSize = 15;
             developerText.alignment = TextAlignmentOptions.Left;
         }
 
         if (madeWithText != null)
         {
-            madeWithText.text = $"<size=115%><b>MADE WITH</b></size>\n{madeWith}";
+            madeWithText.text = $"<size=110%><b>MADE WITH</b></size>\n{madeWith}";
             madeWithText.color = darkBrown;
-            madeWithText.fontSize = 18;
+            madeWithText.fontSize = 15;
             madeWithText.alignment = TextAlignmentOptions.Left;
         }
 
         if (versionAndCreditsText != null)
         {
-            versionAndCreditsText.text = $"<size=115%><b>VERSION</b></size>\n{version}\n\n<size=115%><b>CREDITS / SPECIAL THANKS</b></size>\n{credits}";
+            versionAndCreditsText.text = $"<size=110%><b>VERSION</b></size>\n{version}\n\n<size=110%><b>CREDITS & SPECIAL THANKS</b></size>\n{credits}";
             versionAndCreditsText.color = darkBrown;
-            versionAndCreditsText.fontSize = 18;
+            versionAndCreditsText.fontSize = 15;
             versionAndCreditsText.alignment = TextAlignmentOptions.Left;
         }
     }
