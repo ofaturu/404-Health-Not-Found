@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: ea847a8c500f04a4f96b294e0bbe6077
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6278628365606804604
+    second: milo-idle_0
+  - first:
+      213: 514540421427956595
+    second: milo-idle_1
+  - first:
+      213: -594562094655386490
+    second: milo-idle_2
+  - first:
+      213: 6552976182245925159
+    second: milo-idle_3
+  - first:
+      213: 6781490532127633085
+    second: milo-idle_4
+  - first:
+      213: -6683435591468922407
+    second: milo-idle_5
+  - first:
+      213: 7100760810710898086
+    second: milo-idle_6
+  - first:
+      213: 957025091187289335
+    second: milo-idle_7
+  - first:
+      213: 4274851986324466940
+    second: milo-idle_8
+  - first:
+      213: 1863277869437995776
+    second: milo-idle_9
+  - first:
+      213: 7101304116264227687
+    second: milo-idle_10
+  - first:
+      213: 5863313290446328495
+    second: milo-idle_11
+  - first:
+      213: -8141693016945590912
+    second: milo-idle_12
+  - first:
+      213: -2959879005427426385
+    second: milo-idle_13
+  - first:
+      213: 1038963429964438837
+    second: milo-idle_14
+  - first:
+      213: -6515226537348904790
+    second: milo-idle_15
+  - first:
+      213: -1655565946490673208
+    second: milo-idle_16
+  - first:
+      213: -7181070374410733384
+    second: milo-idle_17
+  - first:
+      213: -2403246810669065235
+    second: milo-idle_18
+  - first:
+      213: -9078337784677004852
+    second: milo-idle_19
+  - first:
+      213: -3627123154549667886
+    second: milo-idle_20
+  - first:
+      213: -3574100607962658817
+    second: milo-idle_21
+  - first:
+      213: -218381963664091192
+    second: milo-idle_22
+  - first:
+      213: -2549056521340477210
+    second: milo-idle_23
+  - first:
+      213: -8610393697646440716
+    second: milo-idle_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: milo-idle_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1059
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483a05f54c4ddd8a0800000000000000
+      internalID: -6278628365606804604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1060
+        width: 121
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b0bc189c3042700800000000000000
+      internalID: 514540421427956595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_2
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1060
+        width: 121
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c472fcce0bfb7f0800000000000000
+      internalID: -594562094655386490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_3
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1059
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7212d5c5e19d0fa50800000000000000
+      internalID: 6552976182245925159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_4
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1059
+        width: 120
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe642785b1bc1e50800000000000000
+      internalID: 6781490532127633085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 803
+        width: 121
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9ca4b6dbaaf33a0800000000000000
+      internalID: -6683435591468922407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 804
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5107df558fa8260800000000000000
+      internalID: 7100760810710898086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_7
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 804
+        width: 120
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcaa59ff39084d00800000000000000
+      internalID: 957025091187289335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_8
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 804
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc2e308b33535b30800000000000000
+      internalID: 4274851986324466940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_9
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 804
+        width: 122
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bc2b5a951bbd910800000000000000
+      internalID: 1863277869437995776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 548
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763d2fb2876ec8260800000000000000
+      internalID: 7101304116264227687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_11
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 548
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa251eb5f5cae5150800000000000000
+      internalID: 5863313290446328495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_12
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 548
+        width: 121
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dfdae6655e20f80800000000000000
+      internalID: -8141693016945590912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_13
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 547
+        width: 121
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab9c570ab56ce6d0800000000000000
+      internalID: -2959879005427426385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_14
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 547
+        width: 122
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dd6a12cb32b6e00800000000000000
+      internalID: 1038963429964438837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_15
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 291
+        width: 121
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8ce12cbf34595a0800000000000000
+      internalID: -6515226537348904790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_16
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 291
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7a0311b8f3609e0800000000000000
+      internalID: -1655565946490673208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_17
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 291
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8ba2a9a86b75c90800000000000000
+      internalID: -7181070374410733384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_18
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 291
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debda7632c3f5aed0800000000000000
+      internalID: -2403246810669065235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_19
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 291
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9025942e3430280800000000000000
+      internalID: -9078337784677004852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 36
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7097055bed9adc0800000000000000
+      internalID: -3627123154549667886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_21
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 36
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7c0e6fe6e366ec0800000000000000
+      internalID: -3574100607962658817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_22
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 36
+        width: 120
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c71376d2c628fcf0800000000000000
+      internalID: -218381963664091192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_23
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 35
+        width: 120
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ab1d699eef9cd0800000000000000
+      internalID: -2549056521340477210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-idle_24
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 35
+        width: 120
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe85834d8cb18880800000000000000
+      internalID: -8610393697646440716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      milo-idle_0: -6278628365606804604
+      milo-idle_1: 514540421427956595
+      milo-idle_10: 7101304116264227687
+      milo-idle_11: 5863313290446328495
+      milo-idle_12: -8141693016945590912
+      milo-idle_13: -2959879005427426385
+      milo-idle_14: 1038963429964438837
+      milo-idle_15: -6515226537348904790
+      milo-idle_16: -1655565946490673208
+      milo-idle_17: -7181070374410733384
+      milo-idle_18: -2403246810669065235
+      milo-idle_19: -9078337784677004852
+      milo-idle_2: -594562094655386490
+      milo-idle_20: -3627123154549667886
+      milo-idle_21: -3574100607962658817
+      milo-idle_22: -218381963664091192
+      milo-idle_23: -2549056521340477210
+      milo-idle_24: -8610393697646440716
+      milo-idle_3: 6552976182245925159
+      milo-idle_4: 6781490532127633085
+      milo-idle_5: -6683435591468922407
+      milo-idle_6: 7100760810710898086
+      milo-idle_7: 957025091187289335
+      milo-idle_8: 4274851986324466940
+      milo-idle_9: 1863277869437995776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
