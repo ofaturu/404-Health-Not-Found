@@ -771,6 +771,7 @@ public class MainMenuController : MonoBehaviour
 
         // New Game initializes Slot 1 and resets progress
         GameProgress.ActiveSlot = 1;
+        GameProgress.ResetPlayerState();
         GameProgress.SaveSlot(1, GetTargetLevelScene(), "Level 1");
 
         Time.timeScale = 1f;

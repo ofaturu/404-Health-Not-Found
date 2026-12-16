@@ -18,6 +18,8 @@ public static class GameProgress
     private const string SAVE_SCENE_KEY = "SavedScene";
     private const string ACTIVE_SLOT_KEY = "ActiveSaveSlot";
     private const string SLOT_KEY_PREFIX = "SaveSlot_";
+    private const string PLAYER_HP_KEY_PREFIX = "PlayerHP_Slot_";
+    private const string PLAYER_COFFEE_KEY_PREFIX = "PlayerCoffee_Slot_";
 
     public static int ActiveSlot
     {
@@ -205,7 +207,58 @@ public static class GameProgress
         DeleteSlot(1);
         DeleteSlot(2);
         PlayerPrefs.DeleteKey(SAVE_SCENE_KEY);
+        PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + 1);
+        PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + 2);
+        PlayerPrefs.DeleteKey(PLAYER_COFFEE_KEY_PREFIX + 1);
+        PlayerPrefs.DeleteKey(PLAYER_COFFEE_KEY_PREFIX + 2);
         PlayerPrefs.Save();
         Debug.Log("[SaveSystem] All Progress Cleared!");
+    }
+
+    // ==========================================
+    // PLAYER HP & COFFEE PERSISTENCE
+    // ==========================================
+
+    public static void SaveHealth(float currentHealth)
+    {
+        PlayerPrefs.SetFloat(PLAYER_HP_KEY_PREFIX + ActiveSlot, currentHealth);
+        PlayerPrefs.Save();
+    }
+
+    public static float GetSavedHealth(float defaultMaxHealth)
+    {
+        string key = PLAYER_HP_KEY_PREFIX + ActiveSlot;
+        if (!PlayerPrefs.HasKey(key))
+            return defaultMaxHealth;
+
+        float saved = PlayerPrefs.GetFloat(key, defaultMaxHealth);
+        return saved > 0f ? Mathf.Min(saved, defaultMaxHealth) : defaultMaxHealth;
+    }
+
+    public static void SaveCoffee(int coffeeCount)
+    {
+        PlayerPrefs.SetInt(PLAYER_COFFEE_KEY_PREFIX + ActiveSlot, Mathf.Max(0, coffeeCount));
+        PlayerPrefs.Save();
+    }
+
+    public static int GetSavedCoffee(int defaultCoffee)
+    {
+        string key = PLAYER_COFFEE_KEY_PREFIX + ActiveSlot;
+        return PlayerPrefs.HasKey(key)
+            ? Mathf.Max(0, PlayerPrefs.GetInt(key, defaultCoffee))
+            : Mathf.Max(0, defaultCoffee);
+    }
+
+    public static void ResetHealthOnly()
+    {
+        PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + ActiveSlot);
+        PlayerPrefs.Save();
+    }
+
+    public static void ResetPlayerState()
+    {
+        PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + ActiveSlot);
+        PlayerPrefs.DeleteKey(PLAYER_COFFEE_KEY_PREFIX + ActiveSlot);
+        PlayerPrefs.Save();
     }
 }

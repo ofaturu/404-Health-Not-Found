@@ -30,3 +30,13 @@ MonoBehaviour:
     answerB: Menghindari minum
     correctAnswerIndex: 0
     explanation: Air membantu menggantikan cairan tubuh yang hilang.
+  - question: Berapa lama waktu tidur yang dianjurkan untuk orang dewasa setiap malam?
+    answerA: 7 sampai 9 jam
+    answerB: 2 sampai 3 jam
+    correctAnswerIndex: 0
+    explanation: Tidur 7 hingga 9 jam membantu tubuh pulih dan menjaga daya tahan tubuh.
+  - question: Mengapa kita dianjurkan mencuci tangan dengan sabun sebelum makan?
+    answerA: Menghilangkan kuman dan bakteri penyebab penyakit
+    answerB: Membuat tangan menjadi lebih dingin
+    correctAnswerIndex: 0
+    explanation: Sabun dan air mengalir efektif membersihkan kuman sebelum masuk ke tubuh.

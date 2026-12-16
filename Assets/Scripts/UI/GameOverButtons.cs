@@ -11,6 +11,7 @@ public class GameOverButtons : MonoBehaviour
     {
         AudioManager.Instance?.PlayClick();
         Time.timeScale = 1f;
+        GameProgress.ResetHealthOnly();
 
         string currentScene =
             SceneManager.GetActiveScene().name;

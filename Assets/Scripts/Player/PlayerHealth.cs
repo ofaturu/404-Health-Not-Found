@@ -25,7 +25,25 @@ public class PlayerHealth : MonoBehaviour
     private void Awake()
     {
         maxHealth = Mathf.Max(1f, maxHealth);
+        currentHealth = GameProgress.GetSavedHealth(maxHealth);
         currentHealth = Mathf.Clamp(currentHealth, 0f, maxHealth);
+
+        if (healthBarFill != null)
+        {
+            if (healthBarFill.sprite == null)
+            {
+                Texture2D tex = Texture2D.whiteTexture;
+                healthBarFill.sprite = Sprite.Create(
+                    tex,
+                    new Rect(0f, 0f, tex.width, tex.height),
+                    new Vector2(0.5f, 0.5f)
+                );
+            }
+
+            healthBarFill.type = Image.Type.Filled;
+            healthBarFill.fillMethod = Image.FillMethod.Horizontal;
+            healthBarFill.fillOrigin = (int)Image.OriginHorizontal.Left;
+        }
 
         UpdateHealthUI();
     }
@@ -36,6 +54,7 @@ public class PlayerHealth : MonoBehaviour
             return;
 
         currentHealth = Mathf.Max(0f, currentHealth - damage);
+        GameProgress.SaveHealth(currentHealth);
 
         UpdateHealthUI();
 
@@ -59,6 +78,7 @@ public class PlayerHealth : MonoBehaviour
             return;
 
         currentHealth = Mathf.Min(maxHealth, currentHealth + amount);
+        GameProgress.SaveHealth(currentHealth);
 
         UpdateHealthUI();
 

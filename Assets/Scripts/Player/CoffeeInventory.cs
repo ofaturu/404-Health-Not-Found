@@ -6,7 +6,7 @@ using TMPro;
 public class CoffeeInventory : MonoBehaviour
 {
     [Header("Coffee Settings")]
-    [SerializeField] private int startingCoffee = 1;
+    [SerializeField] private int startingCoffee = 0;
     [SerializeField] private int coffeeCount = 0;
     [SerializeField] private float healAmount = 20f;
 
@@ -17,8 +17,11 @@ public class CoffeeInventory : MonoBehaviour
 
     private void Start()
     {
-        // Hadiah Coffee ketika permainan dimulai.
-        coffeeCount = startingCoffee;
+        if (playerHealth == null)
+            playerHealth = FindFirstObjectByType<PlayerHealth>();
+
+        // Muat sisa Coffee dari scene sebelumnya.
+        coffeeCount = GameProgress.GetSavedCoffee(startingCoffee);
 
         if (playerHealth != null)
         {
@@ -49,6 +52,7 @@ public class CoffeeInventory : MonoBehaviour
         AudioManager.Instance?.PlayCoffeeHeal();
 
         coffeeCount--;
+        GameProgress.SaveCoffee(coffeeCount);
 
         UpdateUI();
 
@@ -61,6 +65,7 @@ public class CoffeeInventory : MonoBehaviour
             return;
 
         coffeeCount += amount;
+        GameProgress.SaveCoffee(coffeeCount);
         AudioManager.Instance?.PlayPickup();
         UpdateUI();
     }

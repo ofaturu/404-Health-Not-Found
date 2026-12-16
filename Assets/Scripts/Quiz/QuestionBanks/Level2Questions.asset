@@ -13,4 +13,29 @@ MonoBehaviour:
   m_Name: Level2Questions
   m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionBank
   levelName: 2
-  questions: []
+  questions:
+  - question: Nutrisi apa yang menjadi sumber energi utama bagi tubuh?
+    answerA: Karbohidrat
+    answerB: Garam berlebih
+    correctAnswerIndex: 0
+    explanation: Karbohidrat diolah tubuh menjadi glukosa sebagai sumber energi utama.
+  - question: Apa manfaat rutin berolahraga minimal 30 menit setiap hari?
+    answerA: Menjaga kesehatan jantung dan kebugaran
+    answerB: Membuat otot mudah kram setiap saat
+    correctAnswerIndex: 0
+    explanation: Olahraga teratur melancarkan peredaran darah dan menyehatkan jantung.
+  - question: Bagaimana posisi duduk yang baik saat bekerja di depan laptop?
+    answerA: Punggung tegak dan layar sejajar mata
+    answerB: Membungkuk dengan layar terlalu dekat
+    correctAnswerIndex: 0
+    explanation: Postur duduk tegak mencegah nyeri punggung, leher, dan ketegangan mata.
+  - question: Apa fungsi utama vitamin C bagi tubuh?
+    answerA: Membantu menjaga daya tahan tubuh
+    answerB: Menggantikan fungsi air putih
+    correctAnswerIndex: 0
+    explanation: Vitamin C berperan penting dalam mendukung sistem kekebalan tubuh.
+  - question: Mengapa kita perlu mengistirahatkan mata setiap 20 menit saat menatap layar?
+    answerA: Mencegah mata lelah dan kering
+    answerB: Agar layar komputer lebih awet
+    correctAnswerIndex: 0
+    explanation: Aturan 20-20-20 membantu merilekskan otot mata dan mengurangi kelelahan.

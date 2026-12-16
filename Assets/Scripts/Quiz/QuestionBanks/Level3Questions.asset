@@ -13,4 +13,29 @@ MonoBehaviour:
   m_Name: Level3Questions
   m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionBank
   levelName: 3
-  questions: []
+  questions:
+  - question: Apa langkah pertama yang tepat saat mengalami luka gores ringan?
+    answerA: Membersihkan luka dengan air mengalir
+    answerB: Menutup luka langsung dengan tanah
+    correctAnswerIndex: 0
+    explanation: Air mengalir membersihkan kotoran dan mengurangi risiko infeksi pada luka.
+  - question: Apa dampak buruk mengonsumsi makanan tinggi gula secara berlebihan setiap hari?
+    answerA: Meningkatkan risiko diabetes dan obesitas
+    answerB: Meningkatkan kekuatan tulang secara instan
+    correctAnswerIndex: 0
+    explanation: Asupan gula berlebih dapat memicu lonjakan gula darah dan penumpukan lemak.
+  - question: Apa cara efektif untuk mengelola stres berlebih?
+    answerA: Istirahat cukup, relaksasi, dan olahraga teratur
+    answerB: Begadang terus-menerus tanpa henti
+    correctAnswerIndex: 0
+    explanation: Istirahat dan aktivitas fisik membantu menyeimbangkan hormon stres.
+  - question: Mengapa ventilasi udara di dalam ruangan penting bagi kesehatan?
+    answerA: Menjaga sirkulasi udara bersih dan mengurangi pengap
+    answerB: Menghilangkan kebutuhan membersihkan kamar
+    correctAnswerIndex: 0
+    explanation: Pertukaran udara yang baik membantu mengurangi debu, lembap, dan kuman di ruangan.
+  - question: Apa tanda umum tubuh mulai mengalami dehidrasi?
+    answerA: Bibir kering, lemas, dan jarang buang air kecil
+    answerB: Suhu ruangan terasa lebih dingin
+    correctAnswerIndex: 0
+    explanation: Kekurangan cairan membuat tubuh lemas, mulut kering, dan produksi urine berkurang.

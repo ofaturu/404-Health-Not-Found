@@ -32,6 +32,10 @@ public class QuizManager : MonoBehaviour
     [Header("Damage Settings")]
     [SerializeField] private float wrongAnswerDamage = 20f;
 
+    [Header("Coffee Streak Reward")]
+    [SerializeField] private CoffeeInventory coffeeInventory;
+    [SerializeField] private int streakRequiredForCoffee = 3;
+
     private Dictionary<QuizQuestionBank, Queue<int>>
         shuffledQuestions = new Dictionary<QuizQuestionBank, Queue<int>>();
 
@@ -41,6 +45,7 @@ public class QuizManager : MonoBehaviour
     private bool quizActive;
     private bool damageAlreadyApplied;
     private bool isCompleting;
+    private int consecutiveCorrectAnswers;
 
     // ==========================================
     // INITIALIZATION
@@ -239,10 +244,29 @@ public class QuizManager : MonoBehaviour
 
         AudioManager.Instance?.PlayQuizCorrect();
 
+        consecutiveCorrectAnswers++;
+        bool earnedCoffee = false;
+
+        if (consecutiveCorrectAnswers >= Mathf.Max(1, streakRequiredForCoffee))
+        {
+            if (coffeeInventory == null)
+                coffeeInventory = FindFirstObjectByType<CoffeeInventory>();
+
+            if (coffeeInventory != null)
+            {
+                coffeeInventory.AddCoffee(1);
+                earnedCoffee = true;
+            }
+
+            consecutiveCorrectAnswers = 0;
+        }
+
         if (feedbackText != null)
         {
             feedbackText.gameObject.SetActive(true);
-            feedbackText.text = "BENAR! Enemy berhasil dikalahkan!";
+            feedbackText.text = earnedCoffee
+                ? "BENAR! +1 Coffee didapat (" + streakRequiredForCoffee + "x Benar Berurutan)!"
+                : "BENAR! Enemy berhasil dikalahkan! (Streak: " + consecutiveCorrectAnswers + "/" + streakRequiredForCoffee + ")";
         }
 
         if (explanationText != null)
@@ -266,6 +290,7 @@ public class QuizManager : MonoBehaviour
     private void WrongAnswer()
     {
         AudioManager.Instance?.PlayQuizWrong();
+        consecutiveCorrectAnswers = 0;
 
         if (feedbackText != null)
         {
