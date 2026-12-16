@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: c00a2cab0a1c2db4a8824434be4d5d57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8458401398396054353
+    second: milo-jump-v1_0
+  - first:
+      213: 5253847358721295592
+    second: milo-jump-v1_1
+  - first:
+      213: 622365751986366427
+    second: milo-jump-v1_2
+  - first:
+      213: -4146957570655570494
+    second: milo-jump-v1_3
+  - first:
+      213: -2614819786848932445
+    second: milo-jump-v1_4
+  - first:
+      213: 2826268666500465521
+    second: milo-jump-v1_5
+  - first:
+      213: -8883439790631517401
+    second: milo-jump-v1_6
+  - first:
+      213: -3075716903663784073
+    second: milo-jump-v1_7
+  - first:
+      213: 2443024592853274342
+    second: milo-jump-v1_8
+  - first:
+      213: 3561847603617255040
+    second: milo-jump-v1_9
+  - first:
+      213: 6706756508942066465
+    second: milo-jump-v1_10
+  - first:
+      213: -7320042704002153356
+    second: milo-jump-v1_11
+  - first:
+      213: -7484553054112150180
+    second: milo-jump-v1_12
+  - first:
+      213: 1743407783720710119
+    second: milo-jump-v1_13
+  - first:
+      213: 1543031973698797732
+    second: milo-jump-v1_14
+  - first:
+      213: 5327641850252202087
+    second: milo-jump-v1_15
+  - first:
+      213: 4496972755583325797
+    second: milo-jump-v1_16
+  - first:
+      213: -7660985995639297888
+    second: milo-jump-v1_17
+  - first:
+      213: 8420646774440999490
+    second: milo-jump-v1_18
+  - first:
+      213: -2784228008704360404
+    second: milo-jump-v1_19
+  - first:
+      213: -5311598983543299414
+    second: milo-jump-v1_20
+  - first:
+      213: -8399400726262424353
+    second: milo-jump-v1_21
+  - first:
+      213: -470401202416708440
+    second: milo-jump-v1_22
+  - first:
+      213: -8048256106270418083
+    second: milo-jump-v1_23
+  - first:
+      213: -2607319658350336154
+    second: milo-jump-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: milo-jump-v1_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1082
+        width: 93
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b601fd147426570800000000000000
+      internalID: 8458401398396054353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_1
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1081
+        width: 94
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e405b0365a69e840800000000000000
+      internalID: 5253847358721295592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1081
+        width: 93
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7248f9a5613a800800000000000000
+      internalID: 622365751986366427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_3
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1081
+        width: 92
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5357e9f0c0376c0800000000000000
+      internalID: -4146957570655570494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 1081
+        width: 92
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ade43df14b46bbd0800000000000000
+      internalID: -2614819786848932445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_5
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 826
+        width: 92
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173c392c06ce83720800000000000000
+      internalID: 2826268666500465521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_6
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 826
+        width: 88
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72386dfa39ea7b480800000000000000
+      internalID: -8883439790631517401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_7
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 849
+        width: 90
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fa47f95cbd055d0800000000000000
+      internalID: -3075716903663784073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_8
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 858
+        width: 92
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee009a6ced57e120800000000000000
+      internalID: 2443024592853274342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 860
+        width: 93
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ecea526893e6130800000000000000
+      internalID: 3561847603617255040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 606
+        width: 94
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e78ec28f231d50800000000000000
+      internalID: 6706756508942066465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 605
+        width: 94
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4740347a1fbf96a90800000000000000
+      internalID: -7320042704002153356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 601
+        width: 94
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d8413f6a6812890800000000000000
+      internalID: -7484553054112150180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_13
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 596
+        width: 95
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efe25f6424d13810800000000000000
+      internalID: 1743407783720710119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 591
+        width: 94
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0036d9763f96510800000000000000
+      internalID: 1543031973698797732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_15
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 312
+        width: 95
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76099c629069fe940800000000000000
+      internalID: 5327641850252202087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_16
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 313
+        width: 93
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566572d25e4786e30800000000000000
+      internalID: 4496972755583325797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_17
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 314
+        width: 93
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a86dac93d5bea590800000000000000
+      internalID: -7660985995639297888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_18
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 313
+        width: 92
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a389970a52cd470800000000000000
+      internalID: 8420646774440999490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 313
+        width: 92
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20cb77a06f6c59d0800000000000000
+      internalID: -2784228008704360404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 57
+        width: 92
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa26394ddd86946b0800000000000000
+      internalID: -5311598983543299414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 57
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc58f89a855f6b80800000000000000
+      internalID: -8399400726262424353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 57
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a41904499cc879f0800000000000000
+      internalID: -470401202416708440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_23
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 57
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b126c76b9de4090800000000000000
+      internalID: -8048256106270418083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-jump-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 57
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667a22cb590f0dbd0800000000000000
+      internalID: -2607319658350336154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      milo-jump-v1_0: 8458401398396054353
+      milo-jump-v1_1: 5253847358721295592
+      milo-jump-v1_10: 6706756508942066465
+      milo-jump-v1_11: -7320042704002153356
+      milo-jump-v1_12: -7484553054112150180
+      milo-jump-v1_13: 1743407783720710119
+      milo-jump-v1_14: 1543031973698797732
+      milo-jump-v1_15: 5327641850252202087
+      milo-jump-v1_16: 4496972755583325797
+      milo-jump-v1_17: -7660985995639297888
+      milo-jump-v1_18: 8420646774440999490
+      milo-jump-v1_19: -2784228008704360404
+      milo-jump-v1_2: 622365751986366427
+      milo-jump-v1_20: -5311598983543299414
+      milo-jump-v1_21: -8399400726262424353
+      milo-jump-v1_22: -470401202416708440
+      milo-jump-v1_23: -8048256106270418083
+      milo-jump-v1_24: -2607319658350336154
+      milo-jump-v1_3: -4146957570655570494
+      milo-jump-v1_4: -2614819786848932445
+      milo-jump-v1_5: 2826268666500465521
+      milo-jump-v1_6: -8883439790631517401
+      milo-jump-v1_7: -3075716903663784073
+      milo-jump-v1_8: 2443024592853274342
+      milo-jump-v1_9: 3561847603617255040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

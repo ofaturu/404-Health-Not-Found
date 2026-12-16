@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 93f3a1fc715eb3343ae70c0090a5176f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4806026715596535878
+    second: milo-walk_0
+  - first:
+      213: -8993533940459058198
+    second: milo-walk_1
+  - first:
+      213: 1180223176178070650
+    second: milo-walk_2
+  - first:
+      213: 3018935762194605437
+    second: milo-walk_3
+  - first:
+      213: -1099603957634262395
+    second: milo-walk_4
+  - first:
+      213: 4552055334011503800
+    second: milo-walk_5
+  - first:
+      213: -8596138513846412273
+    second: milo-walk_6
+  - first:
+      213: -28325468345139122
+    second: milo-walk_7
+  - first:
+      213: 6858090275109338727
+    second: milo-walk_8
+  - first:
+      213: -9170509380828713087
+    second: milo-walk_9
+  - first:
+      213: 8025492237528854858
+    second: milo-walk_10
+  - first:
+      213: -912694732782108517
+    second: milo-walk_11
+  - first:
+      213: 4253138323730877898
+    second: milo-walk_12
+  - first:
+      213: 5669438869105360496
+    second: milo-walk_13
+  - first:
+      213: 3764184639215784696
+    second: milo-walk_14
+  - first:
+      213: -1415056974359938785
+    second: milo-walk_15
+  - first:
+      213: 2378507817326185254
+    second: milo-walk_16
+  - first:
+      213: -8363725716389835116
+    second: milo-walk_17
+  - first:
+      213: 1528384344817574087
+    second: milo-walk_18
+  - first:
+      213: 4834307869273727859
+    second: milo-walk_19
+  - first:
+      213: 6219444135054903297
+    second: milo-walk_20
+  - first:
+      213: -683031813454643029
+    second: milo-walk_21
+  - first:
+      213: 7225544000281178764
+    second: milo-walk_22
+  - first:
+      213: 4921190802831717158
+    second: milo-walk_23
+  - first:
+      213: -5673268862099282661
+    second: milo-walk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: milo-walk_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1050
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6483b2c95df62b240800000000000000
+      internalID: 4806026715596535878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_1
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1049
+        width: 134
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebc48be78c803380800000000000000
+      internalID: -8993533940459058198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_2
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1049
+        width: 135
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74f6c3c9bef06010800000000000000
+      internalID: 1180223176178070650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_3
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 1049
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d752559a41a65e920800000000000000
+      internalID: 3018935762194605437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_4
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1050
+        width: 135
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a9897c60c6db0f0800000000000000
+      internalID: -1099603957634262395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 794
+        width: 134
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b48dad55362c2f30800000000000000
+      internalID: 4552055334011503800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_6
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 794
+        width: 135
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c5122e09164b880800000000000000
+      internalID: -8596138513846412273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_7
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 794
+        width: 135
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e400139f22e5b9ff0800000000000000
+      internalID: -28325468345139122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_8
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 793
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ef37df4c4dc2f50800000000000000
+      internalID: 6858090275109338727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 793
+        width: 134
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f215a3e4ecbb080800000000000000
+      internalID: -9170509380828713087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_10
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 537
+        width: 135
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41ff8d4ba6406f60800000000000000
+      internalID: 8025492237528854858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_11
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 537
+        width: 136
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b900728e9f47553f0800000000000000
+      internalID: -912694732782108517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_12
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 538
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd449675ce260b30800000000000000
+      internalID: 4253138323730877898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_13
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 538
+        width: 134
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e31dc0d94edae40800000000000000
+      internalID: 5669438869105360496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 537
+        width: 135
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f250716cf11d3430800000000000000
+      internalID: 3764184639215784696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_15
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 282
+        width: 136
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19365add25bc5ce0800000000000000
+      internalID: -1415056974359938785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_16
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 282
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b873b0248220120800000000000000
+      internalID: 2378507817326185254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_17
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 281
+        width: 134
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ec8cb16c31eeb80800000000000000
+      internalID: -8363725716389835116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_18
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 281
+        width: 134
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0ae11c679e53510800000000000000
+      internalID: 1528384344817574087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_19
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 282
+        width: 135
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373afe2d469e61340800000000000000
+      internalID: 4834307869273727859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 25
+        width: 135
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10885522d77ef4650800000000000000
+      internalID: 6219444135054903297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_21
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 26
+        width: 134
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0cebc3f226586f0800000000000000
+      internalID: -683031813454643029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_22
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 26
+        width: 135
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82f6b55cf9464460800000000000000
+      internalID: 7225544000281178764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_23
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 26
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62334ba26f49b4440800000000000000
+      internalID: 4921190802831717158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milo-walk_24
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 25
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15a94737008441b0800000000000000
+      internalID: -5673268862099282661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      milo-walk_0: 4806026715596535878
+      milo-walk_1: -8993533940459058198
+      milo-walk_10: 8025492237528854858
+      milo-walk_11: -912694732782108517
+      milo-walk_12: 4253138323730877898
+      milo-walk_13: 5669438869105360496
+      milo-walk_14: 3764184639215784696
+      milo-walk_15: -1415056974359938785
+      milo-walk_16: 2378507817326185254
+      milo-walk_17: -8363725716389835116
+      milo-walk_18: 1528384344817574087
+      milo-walk_19: 4834307869273727859
+      milo-walk_2: 1180223176178070650
+      milo-walk_20: 6219444135054903297
+      milo-walk_21: -683031813454643029
+      milo-walk_22: 7225544000281178764
+      milo-walk_23: 4921190802831717158
+      milo-walk_24: -5673268862099282661
+      milo-walk_3: 3018935762194605437
+      milo-walk_4: -1099603957634262395
+      milo-walk_5: 4552055334011503800
+      milo-walk_6: -8596138513846412273
+      milo-walk_7: -28325468345139122
+      milo-walk_8: 6858090275109338727
+      milo-walk_9: -9170509380828713087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

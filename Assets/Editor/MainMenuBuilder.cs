@@ -12,7 +12,7 @@ public static class MainMenuBuilder
     {
         Debug.Log("[MainMenuBuilder] Starting Main Menu automated setup...");
 
-        const string scenePath = "Assets/MainMenu.unity";
+        const string scenePath = "Assets/Scenes/MainMenu.unity";
         if (!System.IO.File.Exists(scenePath))
         {
             Debug.LogError($"Scene not found: {scenePath}");
