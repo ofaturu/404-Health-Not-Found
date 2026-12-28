@@ -845,6 +845,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 841eeff173ec4e04280fb3b5ef2eb76b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  firstLevelSceneName: level1
   mainMenuSceneName: MainMenu
 --- !u!114 &137237419
 MonoBehaviour:
@@ -2485,8 +2486,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9960000000}
   - component: {fileID: 514868315}
+  - component: {fileID: 9960000000}
   - component: {fileID: 514868314}
   - component: {fileID: 514868313}
   - component: {fileID: 514868312}
@@ -3221,6 +3222,10 @@ MonoBehaviour:
   speed: 4
   jumpSpeed: 4
   fallThreshold: -10
+  coyoteTime: 0.1
+  jumpBufferTime: 0.1
+  jumpCutMultiplier: 0.5
+  lavaDamage: 10
   groundCheck: {fileID: 473945520}
   groundCheckRadius: 0.2
   groundLayer:
@@ -8728,6 +8733,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextSceneName: level3
   interactionKey: 101
+  customPromptText: 
+  applyPortalTint: 0
+  portalTint: {r: 1, g: 1, b: 1, a: 1}
   interactionUI: {fileID: 1366927056}
   promptText: {fileID: 435155596}
 --- !u!61 &1098024743
@@ -11133,6 +11141,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   keyCountText: {fileID: 964832426}
   targetKeys: 3
+  positionAboveCoffee: 1
+  aboveCoffeePosition: {x: 225, y: 232}
 --- !u!114 &1350124684
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11515,8 +11525,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9960000001}
   - component: {fileID: 1423004164}
+  - component: {fileID: 9960000001}
   - component: {fileID: 1423004163}
   - component: {fileID: 1423004162}
   - component: {fileID: 1423004161}
@@ -16292,7 +16302,7 @@ MonoBehaviour:
   encounterPanel: {fileID: 136183446}
   enemyImage: {fileID: 311779982}
   enemyNameText: {fileID: 893162947}
-  dialogueText: {fileID: 237130782}
+  dialogueText: {fileID: 0}
   questionText: {fileID: 1005862102}
   answerButtonA: {fileID: 982689540}
   answerButtonB: {fileID: 1028026373}
@@ -16517,7 +16527,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -16585,7 +16595,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -16604,8 +16614,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000000}
   - component: {fileID: 9000000051}
+  - component: {fileID: 9900000000}
   - component: {fileID: 9000000052}
   - component: {fileID: 9000000049}
   - component: {fileID: 9000000048}
@@ -16790,7 +16800,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -16858,7 +16868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -16877,8 +16887,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000001}
   - component: {fileID: 9000000059}
+  - component: {fileID: 9900000001}
   - component: {fileID: 9000000060}
   - component: {fileID: 9000000057}
   - component: {fileID: 9000000056}
@@ -17063,7 +17073,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -17131,7 +17141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -17150,8 +17160,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000002}
   - component: {fileID: 9000000067}
+  - component: {fileID: 9900000002}
   - component: {fileID: 9000000068}
   - component: {fileID: 9000000065}
   - component: {fileID: 9000000064}
@@ -17336,7 +17346,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -17404,7 +17414,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -17423,8 +17433,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000003}
   - component: {fileID: 9000000075}
+  - component: {fileID: 9900000003}
   - component: {fileID: 9000000076}
   - component: {fileID: 9000000073}
   - component: {fileID: 9000000072}
@@ -17609,7 +17619,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -17677,7 +17687,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -18219,8 +18229,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9000000044}
   appearOnTrigger: 1
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -18235,7 +18245,6 @@ MonoBehaviour:
   pauseDurationRange: {x: 0.4, y: 1.2}
   flipSpriteByDirection: 1
   spriteFacesRightByDefault: 1
---- !u!114 &9700000001
 --- !u!1 &9700000010
 GameObject:
   m_ObjectHideFlags: 0
@@ -24479,8 +24488,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.17823136, a: 1}
+  spriteRenderer: {fileID: 9700000210}
   appearOnTrigger: 1
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -24495,7 +24504,6 @@ MonoBehaviour:
   pauseDurationRange: {x: 0.4, y: 1.2}
   flipSpriteByDirection: 1
   spriteFacesRightByDefault: 1
---- !u!4 &9700000209
 --- !u!212 &9700000210
 SpriteRenderer:
   serializedVersion: 3
@@ -24546,7 +24554,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.17823136, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -24767,8 +24775,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9700000219}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -24784,6 +24792,20 @@ MonoBehaviour:
   flipSpriteByDirection: 1
   spriteFacesRightByDefault: 1
 --- !u!4 &9700000218
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9700000207}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &9700000219
 SpriteRenderer:
   serializedVersion: 3
@@ -24834,7 +24856,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -25008,7 +25030,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -25224,8 +25246,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000004}
   - component: {fileID: 9800000007}
+  - component: {fileID: 9900000004}
   - component: {fileID: 9800000008}
   - component: {fileID: 9800000009}
   - component: {fileID: 9800000010}
@@ -25304,7 +25326,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -25478,7 +25500,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -25497,8 +25519,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9900000005}
   - component: {fileID: 9800000015}
+  - component: {fileID: 9900000005}
   - component: {fileID: 9800000016}
   - component: {fileID: 9800000017}
   - component: {fileID: 9800000018}
@@ -25521,7 +25543,7 @@ Transform:
   m_GameObject: {fileID: 9800000014}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 45, y: 1.75, z: 0}
+  m_LocalPosition: {x: 38.75, y: 1.25, z: 0}
   m_LocalScale: {x: 2.2205203, y: 1.9977695, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25577,7 +25599,7 @@ SpriteRenderer:
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -541924000, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0.18039216, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -25751,7 +25773,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb28b3275e33b941ade96a6ccf44e28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyQuizTrigger
-  enemyName: SI IJO
+  enemyName: SI MERAH
   enemySprite: {fileID: 699487372, guid: 54b8b6708f959c446ad4b401f3dc7ce6, type: 3}
   enemyDialogue: Aku akan menguji pengetahuanmu!
   questionBank: {fileID: 11400000, guid: 8282f82a2945f8f4dbaa11eef222f42c, type: 2}
@@ -25775,8 +25797,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9000000052}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -25804,8 +25826,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9000000060}
   appearOnTrigger: 1
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -25833,8 +25855,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9000000068}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -25862,8 +25884,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9000000076}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -25891,8 +25913,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9800000008}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -25920,8 +25942,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   applyCustomColor: 1
-  enemyColor: {r: 0.95, g: 0.28, b: 0.28, a: 1}
-  spriteRenderer: {fileID: 0}
+  enemyColor: {r: 1, g: 0, b: 0.18039216, a: 1}
+  spriteRenderer: {fileID: 9800000016}
   appearOnTrigger: 0
   triggerRadius: 6.5
   popInDuration: 0.28
@@ -26293,3 +26315,6 @@ SceneRoots:
   - {fileID: 9700000094}
   - {fileID: 9700000127}
   - {fileID: 9700000160}
+  - {fileID: 9800000001}
+  - {fileID: 9800000007}
+  - {fileID: 9800000015}

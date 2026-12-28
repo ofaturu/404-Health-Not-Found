@@ -20,6 +20,7 @@ public static class GameProgress
     private const string SLOT_KEY_PREFIX = "SaveSlot_";
     private const string PLAYER_HP_KEY_PREFIX = "PlayerHP_Slot_";
     private const string PLAYER_COFFEE_KEY_PREFIX = "PlayerCoffee_Slot_";
+    private const string PLAYER_KEYS_KEY_PREFIX = "PlayerKeys_Slot_";
 
     public static int ActiveSlot
     {
@@ -125,6 +126,9 @@ public static class GameProgress
     {
         slotIndex = Mathf.Clamp(slotIndex, 1, 2);
         PlayerPrefs.DeleteKey(SLOT_KEY_PREFIX + slotIndex);
+        PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + slotIndex);
+        PlayerPrefs.DeleteKey(PLAYER_COFFEE_KEY_PREFIX + slotIndex);
+        PlayerPrefs.DeleteKey(PLAYER_KEYS_KEY_PREFIX + slotIndex);
 
         if (!HasAnyProgress())
         {
@@ -259,6 +263,23 @@ public static class GameProgress
     {
         PlayerPrefs.DeleteKey(PLAYER_HP_KEY_PREFIX + ActiveSlot);
         PlayerPrefs.DeleteKey(PLAYER_COFFEE_KEY_PREFIX + ActiveSlot);
+        PlayerPrefs.DeleteKey(PLAYER_KEYS_KEY_PREFIX + ActiveSlot);
         PlayerPrefs.Save();
+    }
+
+    public static void SaveCollectedKeys(System.Collections.Generic.IEnumerable<string> keys)
+    {
+        string joined = keys != null ? string.Join(",", keys) : string.Empty;
+        PlayerPrefs.SetString(PLAYER_KEYS_KEY_PREFIX + ActiveSlot, joined);
+        PlayerPrefs.Save();
+    }
+
+    public static string[] GetSavedKeys()
+    {
+        string raw = PlayerPrefs.GetString(PLAYER_KEYS_KEY_PREFIX + ActiveSlot, string.Empty);
+        if (string.IsNullOrWhiteSpace(raw))
+            return System.Array.Empty<string>();
+
+        return raw.Split(new[] { ',' }, System.StringSplitOptions.RemoveEmptyEntries);
     }
 }

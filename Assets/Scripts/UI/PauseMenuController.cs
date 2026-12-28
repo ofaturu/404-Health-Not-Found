@@ -278,26 +278,7 @@ public class PauseMenuController : MonoBehaviour
         rt.anchoredPosition = Vector2.zero;
         rt.sizeDelta = size;
 
-        Image img = panel.GetComponent<Image>();
-        Sprite panelSp = Resources.Load<Sprite>("UI/Common/wooden_parchment_panel");
-        if (panelSp != null)
-        {
-            img.sprite = panelSp;
-            img.type = Image.Type.Sliced;
-            img.color = Color.white;
-        }
-        else
-        {
-            img.color = bg;
-            Outline out1 = panel.AddComponent<Outline>();
-            out1.effectColor = border;
-            out1.effectDistance = new Vector2(5f, -5f);
-
-            Outline out2 = panel.AddComponent<Outline>();
-            out2.effectColor = accent;
-            out2.effectDistance = new Vector2(2f, -2f);
-        }
-
+        PixelUIHelper.ApplyWoodenPanel(panel, bg);
         return panel;
     }
 

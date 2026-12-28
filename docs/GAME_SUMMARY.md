@@ -38,10 +38,10 @@ Dokumentasi ini merangkum keseluruhan game **404 Health Not Found**, mulai dari 
 
 ## 4. Mekanik Gameplay & Kontrol
 
-### Kontrol Pemain (`PlayerController.cs`)
+### Kontrol & Feel Pemain (`PlayerController.cs`)
 - **`A` / `D` atau Panah Kiri / Kanan**: Bergerak ke kiri & kanan.
-- **`Space` / `W` / Panah Atas**: Melompat melewati celah lava dan menaiki platform.
-- **`F`**: Mengambil item **Flashdisk Key** (`KeyCollectible.cs`) dan **Water Bottle** (`WaterBottlePickup.cs`).
+- **`Space` / `W` / Panah Atas**: Melompat melewati celah lava dan menaiki platform (dilengkapi **Coyote Time**, **Jump Buffer**, dan **Variable Jump Height** saat tombol dilepas lebih awal, serta stabilisasi kontak `MovingPlatform` saat bergerak turun).
+- **`F`**: Mengambil item **Flashdisk Key** (`KeyCollectible.cs`) dan **Water Bottle** (`WaterBottlePickup.cs`, mendukung multi-checkpoint dalam satu level).
 - **`E`**: Masuk **Portal** maju ke level berikutnya atau **ReturnPortal** kembali ke level sebelumnya (`PortalInteraction.cs`).
 - **`Esc` atau Tombol `|| MENU`**: Membuka **Pause Menu** & penyimpanan progres (`PauseMenuController.cs`).
 
@@ -56,8 +56,8 @@ Dokumentasi ini merangkum keseluruhan game **404 Health Not Found**, mulai dari 
   - **Jawaban Salah**: HP Milo berkurang (`wrongAnswerDamage = 20`) dan tampil penjelasan jawaban yang benar.
 
 ### Item, Checkpoint, & Kondisi Game Over
-- **Flashdisk Key (`0/3`)**: Tersimpan persisten lintas scene melalui `KeyManager` (`DontDestroyOnLoad`). Pemain dapat kembali ke level sebelumnya lewat `ReturnPortal` jika ada Key yang terlewat.
-- **Water Bottle**: Berfungsi sebagai **Checkpoint** (`PlayerRespawnSystem`) jika Milo terjatuh.
+- **Flashdisk Key (`0/3`)**: Tersimpan persisten di memory (`DontDestroyOnLoad`) maupun di `PlayerPrefs` per Save Slot melalui `GameProgress` + `KeyManager`. Pemain juga dapat kembali ke level sebelumnya lewat `ReturnPortal` jika ada Key yang terlewat.
+- **Water Bottle**: Berfungsi sebagai **Checkpoint** terpadu (`PlayerRespawnSystem`) untuk `FallDetector`, `fallThreshold`, maupun `Lava` (menyentuh `Lava` memberi penalti `-10 HP` sebelum respawn ke checkpoint).
 - **Coffee**: Item penyembuh untuk memulihkan HP Milo melalui tombol Coffee di HUD.
 - **Efek Visual Collectible (`PickupParticleEffect.cs`)**: Seluruh Key dan Water Bottle dilengkapi efek *shine halo* berdenyut dan partikel kilau (*sparkle*).
 - **Game Over (`HP = 0`)**: Ketika `PlayerHealth.CurrentHealth <= 0`, event `OnDeath` memicu `GameOverMenuController` secara otomatis di semua level (membekukan waktu, menutup quiz, dan menampilkan menu **RESTART GAME** dari Level 1, **RETRY LEVEL**, atau **MAIN MENU**).
@@ -71,7 +71,7 @@ Dokumentasi ini merangkum keseluruhan game **404 Health Not Found**, mulai dari 
   - **Coffee UI**: Menampilkan jumlah Coffee dan tombol pakai.
   - **Key Counter (`KeyCounterUI`)**: Diposisikan tepat di atas Coffee UI (`KEY 0 / 3`).
 - **HUD Tengah Atas**: Tombol **Pause Menu** (`|| MENU`).
-- **HUD Kanan Atas (`MinimapController.cs`)**: Minimap *real-time* menggunakan kamera ortografis dan `RenderTexture` yang mengikuti posisi Milo beserta label tema level (`LVL 1 • KESEHATAN TUBUH`, dst.), serta otomatis sembunyi saat modal (Quiz/Pause/Game Over) aktif.
+- **HUD Kanan Atas (`MinimapController.cs`)**: Minimap *real-time* menggunakan kamera ortografis dan `RenderTexture` yang mengikuti posisi Milo beserta label tema level (`LVL 1 • KESEHATAN TUBUH`, dst.), dilengkapi titik penanda posisi/arah **Key** (emas) dan **Portal** (hijau), serta otomatis sembunyi saat modal (Quiz/Pause/Game Over) aktif.
 - **Konsistensi Tema UI**: `IntroStory`, `PauseMenu`, dan `GameOver` menggunakan bingkai panel kayu berdaun (*9-slice* `wooden_parchment_panel.png`) serta tombol kayu berdaun & buah oranye yang serasi dengan `MainMenu` dan `HowToPlayPanel`.
 
 ---
@@ -93,7 +93,8 @@ Total terdapat **90 soal** (masing-masing 30 soal per level, dengan distribusi k
 - **Enemy**: `EnemyQuizTrigger.cs`, `EnemyBehaviorController.cs`, `EnemyHealth.cs`
 - **Quiz**: `QuizManager.cs`, `QuizQuestionBank.cs`
 - **Interactables**: `PortalInteraction.cs`, `MovingPlatform.cs`, `KeyCollectible.cs`, `KeyManager.cs`, `WaterBottlePickup.cs`, `PickupParticleEffect.cs`, `KeyFloat.cs`
-- **UI**: `MainMenuController.cs`, `IntroStoryController.cs`, `PauseMenuController.cs`, `GameOverMenuController.cs`, `GameOverButtons.cs`, `KeyCounterUI.cs`, `MinimapController.cs`
+- **UI**: `MainMenuController.cs`, `IntroStoryController.cs`, `PauseMenuController.cs`, `GameOverMenuController.cs`, `GameOverButtons.cs`, `KeyCounterUI.cs`, `MinimapController.cs`, `PixelUIHelper.cs`
+- **Editor Tests**: `SaveSystemTests.cs` (`Tools -> Run Save System Tests` untuk Save Slot, persistensi Key, 3x30 QuestionBanks, dan `PlayerHealth.OnDeath`)
 
 ### Aset UI Custom (`Assets/Resources/UI/`)
 - `Common/wooden_parchment_panel.png` (panel bingkai kayu & daun 9-slice)

@@ -12,14 +12,23 @@ public class PlayerController : MonoBehaviour
     public float speed = 5f;
     public float jumpSpeed = 8f;
     public float fallThreshold = -10f;
+    [SerializeField] private float coyoteTime = 0.1f;
+    [SerializeField] private float jumpBufferTime = 0.1f;
+    [SerializeField] private float jumpCutMultiplier = 0.5f;
+    [SerializeField] private float lavaDamage = 10f;
 
     private float direction;
+    private float coyoteTimer;
+    private float jumpBufferTimer;
+    private float platformExitGraceTimer;
 
     private Rigidbody2D mc;
     private SpriteRenderer spriteRenderer;
     private Animator playerAnimation;
+    private PlayerRespawnSystem respawnSystem;
+    private PlayerHealth playerHealth;
 
-    private Vector3 respawnPoint;
+    private Vector3 fallbackRespawnPoint;
 
 
     // ==========================================
@@ -73,11 +82,15 @@ public class PlayerController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         playerAnimation = GetComponent<Animator>();
+
+        respawnSystem = GetComponent<PlayerRespawnSystem>();
+
+        playerHealth = GetComponent<PlayerHealth>();
     }
 
     private void Start()
     {
-        respawnPoint = transform.position;
+        fallbackRespawnPoint = transform.position;
     }
 
 
@@ -111,6 +124,26 @@ public class PlayerController : MonoBehaviour
         isTouchingGround =
             groundDetected || isStandingOnMovingPlatform;
 
+        if (isTouchingGround)
+            coyoteTimer = coyoteTime;
+        else
+            coyoteTimer -= Time.deltaTime;
+
+        if (platformExitGraceTimer > 0f)
+        {
+            platformExitGraceTimer -= Time.deltaTime;
+            if (platformExitGraceTimer <= 0f)
+            {
+                currentPlatform = null;
+                isStandingOnMovingPlatform = false;
+            }
+        }
+
+        if (canMove && Input.GetButtonDown("Jump"))
+            jumpBufferTimer = jumpBufferTime;
+        else
+            jumpBufferTimer -= Time.deltaTime;
+
         if (!groundStateInitialized)
         {
             wasTouchingGround = isTouchingGround;
@@ -140,24 +173,37 @@ public class PlayerController : MonoBehaviour
         }
 
 
-        // Jump
+        // Jump (with Coyote Time & Jump Buffer)
         if (canMove &&
-            Input.GetButtonDown("Jump") &&
-            isTouchingGround)
+            jumpBufferTimer > 0f &&
+            coyoteTimer > 0f)
         {
             mc.linearVelocity = new Vector2(
                 mc.linearVelocity.x,
                 jumpSpeed
             );
 
+            coyoteTimer = 0f;
+            jumpBufferTimer = 0f;
+
             // Release Moving Platform
             currentPlatform = null;
-
+            platformExitGraceTimer = 0f;
             isStandingOnMovingPlatform = false;
-
             isTouchingGround = false;
 
             AudioManager.Instance?.PlayJump();
+        }
+
+        // Variable Jump Height
+        if (canMove &&
+            Input.GetButtonUp("Jump") &&
+            mc.linearVelocity.y > 0f)
+        {
+            mc.linearVelocity = new Vector2(
+                mc.linearVelocity.x,
+                mc.linearVelocity.y * jumpCutMultiplier
+            );
         }
 
 
@@ -312,9 +358,7 @@ public class PlayerController : MonoBehaviour
 
         if (platform != null && currentPlatform == platform)
         {
-            currentPlatform = null;
-
-            isStandingOnMovingPlatform = false;
+            platformExitGraceTimer = 0.08f;
         }
     }
 
@@ -343,6 +387,7 @@ public class PlayerController : MonoBehaviour
                     lastPlatformPosition = platform.position;
                 }
 
+                platformExitGraceTimer = 0f;
                 isStandingOnMovingPlatform = true;
 
                 return;
@@ -359,6 +404,13 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.CompareTag("Lava"))
         {
+            if (playerHealth != null && lavaDamage > 0f)
+            {
+                playerHealth.TakeDamage(lavaDamage);
+                if (playerHealth.IsDead)
+                    return;
+            }
+
             Respawn();
         }
     }
@@ -371,24 +423,28 @@ public class PlayerController : MonoBehaviour
     public void Respawn()
     {
         currentPlatform = null;
-
+        platformExitGraceTimer = 0f;
         isStandingOnMovingPlatform = false;
-
         isTouchingGround = false;
-
+        coyoteTimer = 0f;
+        jumpBufferTimer = 0f;
         direction = 0f;
+
+        if (respawnSystem != null)
+        {
+            respawnSystem.RespawnPlayer();
+            return;
+        }
 
         if (mc != null)
         {
             mc.linearVelocity = Vector2.zero;
-
             mc.angularVelocity = 0f;
-
-            mc.position = respawnPoint;
+            mc.position = fallbackRespawnPoint;
         }
         else
         {
-            transform.position = respawnPoint;
+            transform.position = fallbackRespawnPoint;
         }
 
         Debug.Log("Player Respawned!");

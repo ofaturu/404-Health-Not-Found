@@ -17,6 +17,11 @@ public class MinimapController : MonoBehaviour
     private Camera minimapCamera;
     private RenderTexture minimapTexture;
     private GameObject minimapRoot;
+    private RectTransform viewRect;
+    private RectTransform keyMarker;
+    private RectTransform portalMarker;
+    private Transform keyTarget;
+    private Transform portalTarget;
     private TMP_Text headerLabel;
     private Transform playerTransform;
     private PlayerHealth playerHealth;
@@ -80,6 +85,21 @@ public class MinimapController : MonoBehaviour
         playerTransform = playerObj != null ? playerObj.transform : null;
         playerHealth = FindFirstObjectByType<PlayerHealth>();
 
+        KeyCollectible keyObj = FindFirstObjectByType<KeyCollectible>();
+        keyTarget = keyObj != null ? keyObj.transform : null;
+
+        PortalInteraction[] portals = FindObjectsByType<PortalInteraction>(FindObjectsSortMode.None);
+        portalTarget = null;
+        float bestX = float.MinValue;
+        for (int i = 0; i < portals.Length; i++)
+        {
+            if (portals[i] != null && portals[i].transform.position.x > bestX)
+            {
+                bestX = portals[i].transform.position.x;
+                portalTarget = portals[i].transform;
+            }
+        }
+
         if (headerLabel != null)
             headerLabel.text = GetLevelHeader(sceneName);
 
@@ -139,6 +159,33 @@ public class MinimapController : MonoBehaviour
             targetPos,
             followSpeed * Time.deltaTime
         );
+
+        UpdateWorldMarker(keyMarker, keyTarget);
+        UpdateWorldMarker(portalMarker, portalTarget);
+    }
+
+    private void UpdateWorldMarker(RectTransform marker, Transform target)
+    {
+        if (marker == null)
+            return;
+
+        if (target == null || !target.gameObject.activeInHierarchy || viewRect == null || minimapCamera == null)
+        {
+            if (marker.gameObject.activeSelf)
+                marker.gameObject.SetActive(false);
+            return;
+        }
+
+        if (!marker.gameObject.activeSelf)
+            marker.gameObject.SetActive(true);
+
+        Vector3 vp = minimapCamera.WorldToViewportPoint(target.position);
+        float halfW = viewRect.rect.width * 0.5f - 8f;
+        float halfH = viewRect.rect.height * 0.5f - 8f;
+
+        float x = Mathf.Clamp((vp.x - 0.5f) * viewRect.rect.width, -halfW, halfW);
+        float y = Mathf.Clamp((vp.y - 0.5f) * viewRect.rect.height, -halfH, halfH);
+        marker.anchoredPosition = new Vector2(x, y);
     }
 
     private void EnsureMinimapObjects()
@@ -248,6 +295,10 @@ public class MinimapController : MonoBehaviour
         RawImage raw = viewObj.GetComponent<RawImage>();
         raw.texture = minimapTexture;
         raw.raycastTarget = false;
+        viewRect = viewRt;
+
+        keyMarker = CreateMapMarker(viewObj.transform, "KeyMarker", new Color(1f, 0.85f, 0.2f, 1f), 9f);
+        portalMarker = CreateMapMarker(viewObj.transform, "PortalMarker", new Color(0.35f, 1f, 0.45f, 1f), 10f);
 
         // Center Player Marker Dot
         GameObject dotObj = new GameObject("PlayerMarker", typeof(RectTransform), typeof(Image));
@@ -265,6 +316,25 @@ public class MinimapController : MonoBehaviour
         Outline dotOut = dotObj.AddComponent<Outline>();
         dotOut.effectColor = Color.black;
         dotOut.effectDistance = new Vector2(1.5f, -1.5f);
+    }
+
+    private RectTransform CreateMapMarker(Transform parent, string name, Color color, float size)
+    {
+        GameObject go = new GameObject(name, typeof(RectTransform), typeof(Image));
+        go.transform.SetParent(parent, false);
+        RectTransform rt = go.GetComponent<RectTransform>();
+        rt.anchorMin = new Vector2(0.5f, 0.5f);
+        rt.anchorMax = new Vector2(0.5f, 0.5f);
+        rt.sizeDelta = new Vector2(size, size);
+
+        Image img = go.GetComponent<Image>();
+        img.color = color;
+        img.raycastTarget = false;
+
+        Outline o = go.AddComponent<Outline>();
+        o.effectColor = Color.black;
+        o.effectDistance = new Vector2(1.2f, -1.2f);
+        return rt;
     }
 
     private string GetLevelHeader(string sceneName)

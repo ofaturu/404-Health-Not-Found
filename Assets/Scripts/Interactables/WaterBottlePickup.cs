@@ -10,7 +10,6 @@ public class WaterBottlePickup : MonoBehaviour
     [SerializeField] private PlayerRespawnSystem respawnSystem;
 
     private Collider2D nearbyBottle;
-    private bool bottleCollected = false;
 
     private void Start()
     {
@@ -31,7 +30,7 @@ public class WaterBottlePickup : MonoBehaviour
 
     private void Update()
     {
-        if (nearbyBottle == null || bottleCollected)
+        if (nearbyBottle == null)
             return;
 
         if (Input.GetKeyDown(KeyCode.F))
@@ -46,7 +45,7 @@ public class WaterBottlePickup : MonoBehaviour
         Debug.Log("Trigger terdeteksi: " + collision.name
             + " | Tag: " + collision.tag);
 
-        if (collision.CompareTag("WaterBottle") && !bottleCollected)
+        if (collision.CompareTag("WaterBottle"))
         {
             nearbyBottle = collision;
 
@@ -86,7 +85,6 @@ public class WaterBottlePickup : MonoBehaviour
         AudioManager.Instance?.PlayWaterCheckpoint();
 
         nearbyBottle = null;
-        bottleCollected = true;
 
         Debug.Log("WATER BOTTLE BERHASIL DIAMBIL!");
     }

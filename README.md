@@ -32,16 +32,19 @@
 ## Fitur Utama
 
 - **90 Soal Edukasi Kesehatan** (`Level1Questions`, `Level2Questions`, `Level3Questions` — 30 soal per level dengan feedback benar/salah & penjelasan).
+- **Kontrol 2D Platformer Responsif**: Dilengkapi *Coyote Time*, *Jump Buffer*, *Variable Jump Height*, dan kontak `MovingPlatform` yang stabil.
 - **Enemy Berpatroli & Ambush**: 9 enemy tiap level dengan warna khas level, pergerakan kiri-kanan acak yang halus, deteksi tepi platform, serta kombinasi enemy terlihat dan ambush.
+- **Checkpoint, Lava Penalty, & Save Data**: Respawn terpadu ke checkpoint `WaterBottle`, penalti `-10 HP` saat menyentuh `Lava`, dan persistensi `Key 0/3`, `HP`, & `Coffee` per Save Slot.
 - **Sistem Streak Coffee**: 3 jawaban benar berurutan memberikan **+1 Coffee** untuk memulihkan HP.
 - **Game Over & Restart (HP = 0)**: Menu Game Over otomatis muncul saat HP Milo habis dengan opsi **RESTART GAME** (ulang dari Level 1), **RETRY LEVEL**, dan **MAIN MENU**.
-- **Minimap Real-Time**: Tampil di pojok kanan atas mengikuti posisi Milo beserta label tema level.
+- **Minimap Real-Time**: Tampil di pojok kanan atas mengikuti posisi Milo beserta label tema level dan penanda **Key** (emas) & **Portal** (hijau).
 - **Efek Partikel Collectible**: *Shine halo* dan partikel kilau pada setiap `Key` dan `water bottle`.
 
 ---
 
-## Cara Menjalankan di Unity
+## Cara Menjalankan & Menguji di Unity
 
 1. Buka project menggunakan **Unity `6000.6.3f1`** (atau versi kompatibel).
 2. Pastikan urutan scene di `File -> Build Profiles / Build Settings` sudah sesuai (`MainMenu`, `IntroStory`, `level1`, `level2`, `level3`, `HiddenRoom`).
 3. Buka `Assets/Scenes/MainMenu.unity` lalu tekan **Play**.
+4. Untuk menjalankan unit test Editor: pilih menu `Tools -> Run Save System Tests`.

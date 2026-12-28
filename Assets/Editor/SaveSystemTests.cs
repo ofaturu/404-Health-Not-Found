@@ -44,6 +44,34 @@ public static class SaveSystemTests
         Assert(GameProgress.FormatLevelName("level3") == "Level 3", "FormatLevelName level3 failed");
         Assert(GameProgress.FormatLevelName("HiddenRoom") == "Hidden Room", "FormatLevelName HiddenRoom failed");
 
+        // Test 6: Collected Keys Persistence
+        GameProgress.ActiveSlot = 1;
+        GameProgress.SaveCollectedKeys(new[] { "Key_01", "Key_02" });
+        string[] loadedKeys = GameProgress.GetSavedKeys();
+        Assert(loadedKeys.Length == 2 && loadedKeys[0] == "Key_01" && loadedKeys[1] == "Key_02", "Collected keys persistence failed");
+
+        // Test 7: Question Banks (30 questions each)
+        string[] banks = {
+            "Assets/Scripts/Quiz/QuestionBanks/Level1Questions.asset",
+            "Assets/Scripts/Quiz/QuestionBanks/Level2Questions.asset",
+            "Assets/Scripts/Quiz/QuestionBanks/Level3Questions.asset"
+        };
+        foreach (string bankPath in banks)
+        {
+            QuizQuestionBank bank = AssetDatabase.LoadAssetAtPath<QuizQuestionBank>(bankPath);
+            Assert(bank != null, "Missing QuestionBank: " + bankPath);
+            Assert(bank.questions != null && bank.questions.Length == 30, bankPath + " should have 30 questions");
+        }
+
+        // Test 8: PlayerHealth Death Event
+        GameObject tempPlayer = new GameObject("TempTestPlayer");
+        PlayerHealth ph = tempPlayer.AddComponent<PlayerHealth>();
+        bool deathFired = false;
+        ph.OnDeath += () => deathFired = true;
+        ph.TakeDamage(200f);
+        Assert(ph.IsDead && deathFired, "PlayerHealth should trigger IsDead and OnDeath when HP reaches 0");
+        Object.DestroyImmediate(tempPlayer);
+
         // Clean up
         GameProgress.ClearProgress();
 

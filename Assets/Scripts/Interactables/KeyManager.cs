@@ -19,6 +19,18 @@ public class KeyManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        LoadSavedKeys();
+    }
+
+    private void LoadSavedKeys()
+    {
+        collectedKeys.Clear();
+        foreach (string keyID in GameProgress.GetSavedKeys())
+        {
+            if (!string.IsNullOrWhiteSpace(keyID))
+                collectedKeys.Add(keyID.Trim());
+        }
     }
 
     public bool IsCollected(string keyID)
@@ -33,6 +45,8 @@ public class KeyManager : MonoBehaviour
 
         if (!collectedKeys.Add(keyID))
             return false;
+
+        GameProgress.SaveCollectedKeys(collectedKeys);
 
         Debug.Log(
             "Key terkumpul: " + TotalKeys + "/3"
@@ -51,5 +65,6 @@ public class KeyManager : MonoBehaviour
     public void ResetAllKeys()
     {
         collectedKeys.Clear();
+        GameProgress.SaveCollectedKeys(collectedKeys);
     }
 }
