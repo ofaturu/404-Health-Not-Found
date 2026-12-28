@@ -619,7 +619,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3962e065a8e8b948b1c951f13f0e68a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  firstLevelScene: Level1
+  firstLevelScene: IntroStory
   mainMenuPanel: {fileID: 1167456113}
   continuePanel: {fileID: 0}
   howToPlayPanel: {fileID: 862998182}

@@ -12,30 +12,155 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2533771ad7e92de46a83105d5590fc22, type: 3}
   m_Name: Level3Questions
   m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionBank
-  levelName: 3
+  levelName: 3 - Lingkungan, Digital & P3K
   questions:
-  - question: Apa langkah pertama yang tepat saat mengalami luka gores ringan?
-    answerA: Membersihkan luka dengan air mengalir
-    answerB: Menutup luka langsung dengan tanah
+  - question: Apa langkah pertama yang tepat saat menangani luka gores ringan?
+    answerA: Menutup luka langsung dengan tanah atau bubuk kopi
+    answerB: Membersihkan luka dengan air mengalir dan sabun lembut
+    correctAnswerIndex: 1
+    explanation: Air mengalir membersihkan kotoran dan bakteri sehingga risiko infeksi berkurang.
+  - question: Mengapa aturan 20-20-20 dianjurkan saat bekerja lama di depan layar laptop?
+    answerA: Setiap 20 menit melihat objek 20 kaki selama 20 detik untuk merilekskan mata
+    answerB: Menatap layar 20 cm lebih dekat selama 20 menit
     correctAnswerIndex: 0
-    explanation: Air mengalir membersihkan kotoran dan mengurangi risiko infeksi pada luka.
-  - question: Apa dampak buruk mengonsumsi makanan tinggi gula secara berlebihan setiap hari?
-    answerA: Meningkatkan risiko diabetes dan obesitas
-    answerB: Meningkatkan kekuatan tulang secara instan
+    explanation: Aturan 20-20-20 membantu mengistirahatkan otot fokus mata dan mencegah mata lelah.
+  - question: Bagaimana posisi duduk ergonomis yang benar saat menggunakan komputer?
+    answerA: Membungkuk dengan leher menunduk ke bawah
+    answerB: Punggung tegak tertopang kursi dan layar sejajar pandangan mata
+    correctAnswerIndex: 1
+    explanation: Postur ergonomis mencegah nyeri punggung, leher tegang, dan cedera otot jangka panjang.
+  - question: Mengapa ventilasi udara di dalam kamar atau ruang kerja sangat penting?
+    answerA: Menjaga sirkulasi udara segar dan mengurangi kelembapan serta kuman
+    answerB: Menghilangkan kebutuhan untuk membersihkan debu
     correctAnswerIndex: 0
-    explanation: Asupan gula berlebih dapat memicu lonjakan gula darah dan penumpukan lemak.
-  - question: Apa cara efektif untuk mengelola stres berlebih?
-    answerA: Istirahat cukup, relaksasi, dan olahraga teratur
-    answerB: Begadang terus-menerus tanpa henti
+    explanation: Pertukaran udara yang baik mencegah ruangan pengap, lembap, dan tumbuhnya jamur.
+  - question: Apa tindakan P3K yang benar untuk luka bakar ringan akibat terkena benda panas?
+    answerA: Mengoleskan pasta gigi atau mentega pada luka
+    answerB: Mengaliri area luka dengan air dingin mengalir selama 10 sampai 20 menit
+    correctAnswerIndex: 1
+    explanation: Air dingin mengalir menurunkan suhu jaringan kulit; pasta gigi justru memerangkap panas.
+  - question: Mengapa kita dianjurkan menutup mulut dengan siku bagian dalam saat batuk atau bersin?
+    answerA: Agar percikan droplet tidak menyebar ke udara dan tangan
+    answerB: Agar suara batuk terdengar lebih keras
     correctAnswerIndex: 0
-    explanation: Istirahat dan aktivitas fisik membantu menyeimbangkan hormon stres.
-  - question: Mengapa ventilasi udara di dalam ruangan penting bagi kesehatan?
-    answerA: Menjaga sirkulasi udara bersih dan mengurangi pengap
-    answerB: Menghilangkan kebutuhan membersihkan kamar
+    explanation: Etika batuk mencegah penularan virus melalui droplet dan menjaga telapak tangan tetap bersih.
+  - question: Apa bahaya membiarkan genangan air di sekitar rumah tanpa dibersihkan?
+    answerA: Membuat udara sekitar menjadi terlalu dingin
+    answerB: Menjadi tempat berkembang biaknya nyamuk penyebab demam berdarah
+    correctAnswerIndex: 1
+    explanation: Nyamuk Aedes aegypti bertelur di genangan air bersih; menguras wadah memutus siklusnya.
+  - question: Bagaimana cara tepat menangani mimisan ringan secara mandiri?
+    answerA: Duduk condong ke depan dan memencet cuping hidung selama 10 menit
+    answerB: Mendongakkan kepala ke belakang sejauh mungkin
     correctAnswerIndex: 0
-    explanation: Pertukaran udara yang baik membantu mengurangi debu, lembap, dan kuman di ruangan.
-  - question: Apa tanda umum tubuh mulai mengalami dehidrasi?
-    answerA: Bibir kering, lemas, dan jarang buang air kecil
-    answerB: Suhu ruangan terasa lebih dingin
+    explanation: Condong ke depan mencegah darah mengalir ke tenggorokan yang bisa memicu tersedak atau mual.
+  - question: Apa dampak penggunaan earphone dengan volume terlalu keras dalam waktu lama?
+    answerA: Memperbaiki ketajaman pendengaran
+    answerB: Berisiko merusak sel telinga dan menurunkan kemampuan pendengaran
+    correctAnswerIndex: 1
+    explanation: Paparan suara keras terus-menerus dapat menyebabkan gangguan pendengaran permanen.
+  - question: Mengapa pencahayaan ruangan yang cukup penting saat membaca atau menatap layar?
+    answerA: Mengurangi kontras berlebih yang membuat mata cepat tegang
+    answerB: Membuat baterai laptop terisi lebih cepat
     correctAnswerIndex: 0
-    explanation: Kekurangan cairan membuat tubuh lemas, mulut kering, dan produksi urine berkurang.
+    explanation: Pencahayaan seimbang mencegah mata bekerja terlalu keras menyesuaikan terang layar dan gelap ruangan.
+  - question: Apa fungsi utama kotak P3K di rumah atau kantor?
+    answerA: Menggantikan peran dokter di rumah sakit sepenuhnya
+    answerB: Menyediakan perlengkapan penanganan cepat sebelum bantuan medis tiba
+    correctAnswerIndex: 1
+    explanation: Penanganan awal yang tepat dapat mencegah luka atau kondisi ringan menjadi lebih parah.
+  - question: Apa yang sebaiknya dilakukan jika pergelangan kaki terkilir ringan?
+    answerA: Mengompres es terbungkus kain dan mengistirahatkan kaki
+    answerB: Langsung memijat keras bagian yang bengkak
+    correctAnswerIndex: 0
+    explanation: Metode RICE (Rest, Ice, Compression, Elevation) membantu mengurangi bengkak dan nyeri awal.
+  - question: Mengapa kita tidak boleh membuang sampah sembarangan ke selokan atau sungai?
+    answerA: Membantu air mengalir lebih cepat
+    answerB: Menyumbat aliran air, memicu banjir, dan mencemari sumber air bersih
+    correctAnswerIndex: 1
+    explanation: Sampah di saluran air menjadi sarang kuman dan vektor penyakit seperti tikus dan nyamuk.
+  - question: Apa bahaya paparan polusi udara dan asap kendaraan secara terus-menerus?
+    answerA: Mengiritasi saluran pernapasan dan meningkatkan risiko asma atau ISPA
+    answerB: Meningkatkan kadar oksigen murni dalam darah
+    correctAnswerIndex: 0
+    explanation: Partikel halus polusi dapat masuk ke paru-paru dan memicu peradangan saluran napas.
+  - question: Bagaimana cara aman membawa ransel berisi laptop agar tidak mencederai punggung?
+    answerA: Menggantungkan seluruh beban di satu bahu saja
+    answerB: Memakai kedua tali bahu dengan beban seimbang dekat punggung
+    correctAnswerIndex: 1
+    explanation: Beban yang terbagi rata pada dua bahu menjaga keseimbangan tulang belakang.
+  - question: Apa tindakan pertama jika seseorang mengalami pingsan ringan di tempat panas?
+    answerA: Baringkan di tempat teduh, longgarkan pakaian, dan naikkan sedikit kakinya
+    answerB: Memaksa orang tersebut langsung berdiri dan berlari
+    correctAnswerIndex: 0
+    explanation: Posisi kaki sedikit lebih tinggi membantu aliran darah kembali ke otak dengan lebih lancar.
+  - question: Mengapa kita perlu membersihkan keyboard, mouse, dan layar ponsel secara berkala?
+    answerA: Agar perangkat tidak perlu diisi daya lagi
+    answerB: Benda yang sering disentuh menjadi sarang bakteri yang mudah berpindah ke wajah
+    correctAnswerIndex: 1
+    explanation: Membersihkan perangkat digital mengurangi perpindahan kuman ke tangan, mulut, dan mata.
+  - question: Apa tanda air minum layak konsumsi secara fisik?
+    answerA: Tidak berwarna, tidak berbau, dan tidak berasa
+    answerB: Berwarna keruh kecokelatan dan berbau tajam
+    correctAnswerIndex: 0
+    explanation: Air yang keruh atau berbau dapat mengandung kontaminan kimia maupun bakteri berbahaya.
+  - question: Apa yang harus dilakukan jika mata terkena debu atau benda asing kecil?
+    answerA: Menggosok mata dengan keras menggunakan tangan
+    answerB: Membilas mata perlahan dengan air bersih mengalir atau cairan pencuci mata
+    correctAnswerIndex: 1
+    explanation: Menggosok mata dapat menggores kornea; pembilasan lembut mengeluarkan partikel dengan aman.
+  - question: Mengapa tanaman hijau di sekitar rumah atau meja kerja bermanfaat?
+    answerA: Membantu menyaring polutan udara dan memberi efek sejuk secara visual
+    answerB: Menghabiskan seluruh oksigen di ruangan pada siang hari
+    correctAnswerIndex: 0
+    explanation: Tanaman membantu menjaga kelembapan udara alami dan menciptakan suasana lingkungan yang nyaman.
+  - question: Apa risiko menatap layar ponsel dalam posisi tiduran di ruang gelap sebelum tidur?
+    answerA: Mempercepat proses penyembuhan mata minus
+    answerB: Membuat mata cepat lelah dan mengganggu jam biologis tidur
+    correctAnswerIndex: 1
+    explanation: Cahaya biru layar di ruang gelap memperberat kerja mata dan menekan hormon tidur melatonin.
+  - question: Bagaimana cara menyimpan obat-obatan P3K yang benar di rumah?
+    answerA: Di tempat sejuk, kering, tertutup, dan jauh dari jangkauan anak-anak
+    answerB: Di bawah sinar matahari langsung agar tetap hangat
+    correctAnswerIndex: 0
+    explanation: Panas dan lembap dapat merusak efektivitas bahan aktif obat.
+  - question: Apa manfaat melakukan peregangan pergelangan tangan dan leher setiap 1 hingga 2 jam kerja?
+    answerA: Membuat jari menjadi tidak bisa mengetik cepat
+    answerB: Mencegah kekakuan otot dan cedera akibat gerakan berulang
+    correctAnswerIndex: 1
+    explanation: Peregangan rutin melancarkan aliran darah di otot yang bekerja statis di depan komputer.
+  - question: Mengapa membakar sampah plastik di area permukiman sangat berbahaya?
+    answerA: Menghasilkan asap beracun yang berbahaya jika terhirup
+    answerB: Menghasilkan pupuk organik yang aman untuk sayuran
+    correctAnswerIndex: 0
+    explanation: Pembakaran plastik melepaskan zat kimia berbahaya yang merusak paru-paru dan mencemari udara.
+  - question: Apa tindakan tepat saat melihat teman mengalami kram otot betis mendadak?
+    answerA: Memaksa teman tersebut terus berlari kencang
+    answerB: Menghentikan aktivitas, meregangkan otot perlahan, dan memijat lembut
+    correctAnswerIndex: 1
+    explanation: Peregangan lembut membantu melepaskan kontraksi otot yang menegang tiba-tiba.
+  - question: Mengapa mencuci buah dan sayur dengan air mengalir sebelum dimakan penting?
+    answerA: Menghilangkan sisa pestisida, tanah, dan kuman di permukaan
+    answerB: Menghilangkan seluruh kandungan vitaminnya
+    correctAnswerIndex: 0
+    explanation: Pencucian yang bersih mencegah keracunan makanan dan infeksi saluran cerna.
+  - question: Apa yang dimaksud dengan text neck syndrome pada pengguna gawai?
+    answerA: Infeksi tenggorokan karena terlalu banyak membaca
+    answerB: Nyeri leher dan bahu akibat terlalu sering menunduk menatap layar
+    correctAnswerIndex: 1
+    explanation: Posisi kepala menunduk memberi beban berlebih pada otot dan ruas tulang leher.
+  - question: Bagaimana cara menghindari penyebaran penyakit saat merawat anggota keluarga yang flu?
+    answerA: Memakai masker, cuci tangan setelah kontak, dan tidak berbagi alat makan
+    answerB: Menggunakan gelas dan handuk yang sama secara bergantian
+    correctAnswerIndex: 0
+    explanation: Pemisahan alat pribadi dan kebersihan tangan memutus rantai penularan virus.
+  - question: Apa tujuan gerakan 3M Plus dalam menjaga kesehatan lingkungan rumah?
+    answerA: Membuang semua air minum ke halaman rumah
+    answerB: Menguras, Menutup, dan Mendaur ulang barang bekas pencegah sarang nyamuk
+    correctAnswerIndex: 1
+    explanation: Program 3M Plus efektif menekan populasi nyamuk penular demam berdarah di lingkungan.
+  - question: Kapan kita harus segera menghubungi layanan gawat darurat medis (112 / 119)?
+    answerA: Saat terjadi perdarahan hebat, sesak napas berat, atau tidak sadarkan diri
+    answerB: Saat hanya mengalami pegal ringan setelah berjalan kaki
+    correctAnswerIndex: 0
+    explanation: Kondisi darurat yang mengancam nyawa memerlukan penanganan medis profesional secepat mungkin.

@@ -209,6 +209,9 @@ public class QuizManager : MonoBehaviour
         if (answerTextB != null)
             answerTextB.text = currentQuestion.answerB;
 
+        FitButtonToText(answerButtonA, answerTextA);
+        FitButtonToText(answerButtonB, answerTextB);
+
         answerButtonA.interactable = true;
         answerButtonB.interactable = true;
 
@@ -217,6 +220,22 @@ public class QuizManager : MonoBehaviour
 
         answerButtonA.onClick.AddListener(() => SubmitAnswer(0));
         answerButtonB.onClick.AddListener(() => SubmitAnswer(1));
+    }
+
+    private void FitButtonToText(Button btn, TMP_Text txt)
+    {
+        if (btn == null || txt == null)
+            return;
+
+        txt.ForceMeshUpdate();
+        RectTransform btnRect = btn.GetComponent<RectTransform>();
+        if (btnRect == null)
+            return;
+
+        float targetHeight = Mathf.Clamp(txt.preferredHeight + 24f, 56f, 110f);
+        Vector2 size = btnRect.sizeDelta;
+        size.y = targetHeight;
+        btnRect.sizeDelta = size;
     }
 
     // ==========================================
@@ -410,6 +429,18 @@ public class QuizManager : MonoBehaviour
     public bool IsQuizActive()
     {
         return quizActive;
+    }
+
+    public void ForceCloseOnDeath()
+    {
+        CancelInvoke();
+        quizActive = false;
+        isCompleting = false;
+
+        if (encounterPanel != null)
+            encounterPanel.SetActive(false);
+
+        HideFeedback();
     }
 
     // ==========================================

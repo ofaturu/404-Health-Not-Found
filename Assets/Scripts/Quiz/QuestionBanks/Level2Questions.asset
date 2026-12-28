@@ -12,30 +12,155 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2533771ad7e92de46a83105d5590fc22, type: 3}
   m_Name: Level2Questions
   m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionBank
-  levelName: 2
+  levelName: 2 - Kesehatan Mental
   questions:
-  - question: Nutrisi apa yang menjadi sumber energi utama bagi tubuh?
-    answerA: Karbohidrat
-    answerB: Garam berlebih
+  - question: Apa yang dimaksud dengan kesehatan mental yang baik?
+    answerA: Tidak pernah merasa sedih seumur hidup
+    answerB: Mampu mengelola stres, mengenali emosi, dan berfungsi produktif
+    correctAnswerIndex: 1
+    explanation: Sehat mental berarti mampu menghadapi tekanan hidup, bekerja dengan baik, dan mengelola emosi secara sehat.
+  - question: Apa langkah awal yang sehat saat merasa kewalahan oleh tugas atau pekerjaan?
+    answerA: Menarik napas dalam, membuat prioritas, dan beristirahat sejenak
+    answerB: Memaksa begadang tanpa jeda hingga tugas selesai semua
     correctAnswerIndex: 0
-    explanation: Karbohidrat diolah tubuh menjadi glukosa sebagai sumber energi utama.
-  - question: Apa manfaat rutin berolahraga minimal 30 menit setiap hari?
-    answerA: Menjaga kesehatan jantung dan kebugaran
-    answerB: Membuat otot mudah kram setiap saat
+    explanation: Jeda singkat dan pemecahan tugas menjadi langkah kecil membantu menurunkan beban mental.
+  - question: Apa yang dimaksud dengan burnout?
+    answerA: Rasa kantuk ringan setelah makan siang
+    answerB: Kelelahan fisik, emosional, dan mental akibat stres berkepanjangan
+    correctAnswerIndex: 1
+    explanation: Burnout terjadi saat tekanan kerja atau belajar berlangsung terus-menerus tanpa pemulihan yang cukup.
+  - question: Mengapa teknik pernapasan dalam dapat meredakan kecemasan?
+    answerA: Mengaktifkan sistem saraf relaksasi dan menurunkan detak jantung
+    answerB: Membuat tubuh kehilangan kesadaran sementara
     correctAnswerIndex: 0
-    explanation: Olahraga teratur melancarkan peredaran darah dan menyehatkan jantung.
-  - question: Bagaimana posisi duduk yang baik saat bekerja di depan laptop?
-    answerA: Punggung tegak dan layar sejajar mata
-    answerB: Membungkuk dengan layar terlalu dekat
+    explanation: Pernapasan lambat dan dalam memberi sinyal ke otak untuk menurunkan respons panik atau stres.
+  - question: Apa sikap yang tepat ketika seorang teman bercerita tentang masalah mentalnya?
+    answerA: Membandingkannya dengan masalah orang lain agar ia diam
+    answerB: Mendengarkan dengan empati tanpa menghakimi
+    correctAnswerIndex: 1
+    explanation: Didengarkan tanpa dihakimi membantu seseorang merasa aman, diterima, dan tidak sendirian.
+  - question: Mengapa tidur yang cukup berpengaruh besar terhadap kesehatan mental?
+    answerA: Kurang tidur membuat emosi lebih sensitif dan mudah cemas
+    answerB: Tidur membuat otak berhenti bekerja sepenuhnya
     correctAnswerIndex: 0
-    explanation: Postur duduk tegak mencegah nyeri punggung, leher, dan ketegangan mata.
-  - question: Apa fungsi utama vitamin C bagi tubuh?
-    answerA: Membantu menjaga daya tahan tubuh
-    answerB: Menggantikan fungsi air putih
+    explanation: Otak memproses emosi dan memulihkan keseimbangan kimia otak saat tidur berkualitas.
+  - question: Apa manfaat menulis jurnal harian (journaling) bagi pikiran?
+    answerA: Menguras tenaga tanpa manfaat apa pun
+    answerB: Membantu meluapkan emosi dan mengenali pemicu stres
+    correctAnswerIndex: 1
+    explanation: Menuliskan pikiran membantu mengurai kekusutan emosi dan memberi sudut pandang lebih jernih.
+  - question: Kapan seseorang sebaiknya mencari bantuan profesional seperti psikolog atau konselor?
+    answerA: Saat masalah emosional mulai mengganggu aktivitas harian dan relasi
+    answerB: Hanya ketika sudah tidak bisa berjalan sama sekali
     correctAnswerIndex: 0
-    explanation: Vitamin C berperan penting dalam mendukung sistem kekebalan tubuh.
-  - question: Mengapa kita perlu mengistirahatkan mata setiap 20 menit saat menatap layar?
-    answerA: Mencegah mata lelah dan kering
-    answerB: Agar layar komputer lebih awet
+    explanation: Konsultasi dini membantu mencegah kondisi mental memburuk dan memberi strategi penanganan yang tepat.
+  - question: Apa dampak membandingkan pencapaian diri terus-menerus di media sosial?
+    answerA: Meningkatkan rasa percaya diri secara instan
+    answerB: Memicu rasa rendah diri, cemas, dan tidak puas pada diri sendiri
+    correctAnswerIndex: 1
+    explanation: Media sosial sering hanya menampilkan sisi terbaik orang lain sehingga memicu perbandingan yang tidak realistis.
+  - question: Apa arti dari menetapkan batasan sehat (healthy boundaries)?
+    answerA: Mengomunikasikan batas kemampuan dan waktu demi menjaga kesejahteraan diri
+    answerB: Menolak membantu siapa pun dalam kondisi apa pun
     correctAnswerIndex: 0
-    explanation: Aturan 20-20-20 membantu merilekskan otot mata dan mengurangi kelelahan.
+    explanation: Batasan sehat melindungi energi mental agar kita tidak mudah dimanfaatkan atau kelelahan emosional.
+  - question: Aktivitas fisik ringan seperti jalan santai dapat memperbaiki suasana hati karena?
+    answerA: Tubuh berhenti memproduksi hormon apa pun
+    answerB: Tubuh melepaskan hormon endorfin yang memicu rasa nyaman
+    correctAnswerIndex: 1
+    explanation: Endorfin dan serotonin membantu meredakan ketegangan mental dan memperbaiki mood.
+  - question: Apa yang sebaiknya dilakukan saat mengalami serangan panik ringan?
+    answerA: Fokus pada napas teratur dan menyadari lingkungan sekitar (grounding)
+    answerB: Menahan napas selama mungkin
+    correctAnswerIndex: 0
+    explanation: Teknik grounding membantu menarik pikiran dari kepanikan kembali ke momen saat ini.
+  - question: Mengapa memendam emosi negatif dalam waktu lama tidak baik bagi kesehatan?
+    answerA: Emosi akan hilang sendiri dalam 5 menit jika diabaikan
+    answerB: Emosi yang dipendam dapat memicu stres kronis dan keluhan fisik
+    correctAnswerIndex: 1
+    explanation: Stres yang tidak tersalurkan sering muncul sebagai sakit kepala, gangguan tidur, atau masalah lambung.
+  - question: Apa contoh self-care (perawatan diri) yang realistis dan sehat?
+    answerA: Mengatur waktu istirahat, makan teratur, dan melakukan hobi positif
+    answerB: Menghabiskan seluruh tabungan untuk belanja impulsif
+    correctAnswerIndex: 0
+    explanation: Self-care sejati berfokus pada pemulihan kebutuhan dasar fisik dan mental secara berkelanjutan.
+  - question: Apa perbedaan antara stres normal dan gangguan kecemasan?
+    answerA: Tidak ada bedanya sama sekali
+    answerB: Stres bersifat sementara sesuai pemicu, gangguan kecemasan menetap dan mengganggu hidup
+    correctAnswerIndex: 1
+    explanation: Stres biasanya mereda setelah masalah selesai, sedangkan gangguan kecemasan bertahan meski tanpa ancaman nyata.
+  - question: Bagaimana cara melatih mindfulness dalam aktivitas sehari-hari?
+    answerA: Melakukan aktivitas dengan kesadaran penuh pada momen saat ini
+    answerB: Memikirkan kesalahan masa lalu dan kekhawatiran masa depan bersamaan
+    correctAnswerIndex: 0
+    explanation: Mindfulness membantu menenangkan pikiran yang berlari dan mengurangi kecemasan berlebihan.
+  - question: Mengapa dukungan sosial dari keluarga atau teman penting untuk kesehatan jiwa?
+    answerA: Membuat kita tidak perlu mengambil keputusan sendiri
+    answerB: Memberikan rasa terhubung dan mengurangi rasa kesepian
+    correctAnswerIndex: 1
+    explanation: Dukungan sosial menjadi penyangga emosional yang kuat saat menghadapi masa sulit.
+  - question: Apa kebiasaan digital yang membantu menjaga ketenangan pikiran?
+    answerA: Membatasi waktu layar dan mematikan notifikasi di jam istirahat
+    answerB: Mengecek notifikasi pekerjaan setiap 5 menit saat hari libur
+    correctAnswerIndex: 0
+    explanation: Jeda dari layar memberi waktu bagi otak untuk beristirahat dari arus informasi yang melelahkan.
+  - question: Apa yang dimaksud dengan self-talk positif?
+    answerA: Mengabaikan semua kesalahan tanpa mau belajar
+    answerB: Menyemangati diri dengan kalimat yang realistis dan membangun
+    correctAnswerIndex: 1
+    explanation: Self-talk positif melatih otak merespons kegagalan dengan cara yang lebih sehat dan tidak menghakimi diri.
+  - question: Mengapa tertawa dan humor sehat bermanfaat bagi kesehatan mental?
+    answerA: Menurunkan kadar hormon stres dan merilekskan ketegangan tubuh
+    answerB: Menghilangkan kebutuhan untuk tidur malam
+    correctAnswerIndex: 0
+    explanation: Tertawa memicu pelepasan endorfin dan membantu menurunkan kadar kortisol (hormon stres).
+  - question: Apa sikap yang bijak saat menghadapi kegagalan atau kesalahan?
+    answerA: Menyalahkan diri sendiri sebagai orang yang tidak berguna
+    answerB: Mengakui rasa kecewa lalu mengevaluasi pelajaran yang bisa diambil
+    correctAnswerIndex: 1
+    explanation: Menerima emosi dan belajar dari kesalahan membangun ketangguhan mental (resilience).
+  - question: Mengapa lingkungan kerja atau belajar yang suportif penting bagi mental?
+    answerA: Mengurangi tekanan psikologis dan meningkatkan rasa aman
+    answerB: Membuat orang tidak perlu berusaha sama sekali
+    correctAnswerIndex: 0
+    explanation: Lingkungan yang saling menghargai menekan risiko burnout dan meningkatkan motivasi.
+  - question: Apa tanda seseorang mungkin sedang mengalami kelelahan emosional?
+    answerA: Merasa bersemangat mencoba hal baru setiap hari
+    answerB: Mudah tersinggung, apatis pada hal yang disukai, dan sulit fokus
+    correctAnswerIndex: 1
+    explanation: Perubahan suasana hati, kehilangan minat, dan sulit berkonsentrasi adalah sinyal awal kelelahan mental.
+  - question: Mengapa mengatakan tidak pada permintaan tambahan saat jadwal penuh itu wajar?
+    answerA: Karena menjaga kapasitas diri lebih penting daripada memaksakan diri hingga tumbang
+    answerB: Karena membantu orang lain selalu merugikan
+    correctAnswerIndex: 0
+    explanation: Menolak secara sopan adalah bagian dari manajemen waktu dan batas diri yang sehat.
+  - question: Apa manfaat berinteraksi dengan alam seperti taman atau ruang hijau bagi pikiran?
+    answerA: Membuat tubuh alergi terhadap udara segar
+    answerB: Menurunkan stres dan memulihkan fokus perhatian
+    correctAnswerIndex: 1
+    explanation: Penelitian menunjukkan waktu di alam menurunkan kortisol dan menenangkan sistem saraf.
+  - question: Apa peran hobi kreatif seperti musik atau menggambar bagi kesehatan mental?
+    answerA: Menjadi sarana relaksasi dan penyaluran ekspresi diri
+    answerB: Membuang waktu produktif tanpa manfaat psikologis
+    correctAnswerIndex: 0
+    explanation: Aktivitas kreatif mengalihkan fokus dari kecemasan dan memberi rasa pencapaian.
+  - question: Mengapa stigma terhadap isu kesehatan mental perlu dihilangkan?
+    answerA: Agar semua orang tidak perlu lagi bekerja
+    answerB: Agar orang tidak takut mencari pertolongan saat membutuhkan
+    correctAnswerIndex: 1
+    explanation: Stigma membuat penderita malu mencari bantuan; empati mendorong pemulihan lebih cepat.
+  - question: Apa yang dimaksud dengan resilience (ketangguhan mental)?
+    answerA: Kemampuan beradaptasi dan bangkit kembali setelah menghadapi kesulitan
+    answerB: Tidak pernah merasakan sakit hati atau kecewa
+    correctAnswerIndex: 0
+    explanation: Orang yang tangguh tetap merasakan sedih atau stres, namun mampu pulih dan melangkah maju.
+  - question: Mengapa mengatur ekspektasi yang realistis penting bagi ketenangan batin?
+    answerA: Membuat kita tidak memiliki tujuan hidup
+    answerB: Mengurangi kekecewaan ekstrem dan tekanan perfeksionisme berlebihan
+    correctAnswerIndex: 1
+    explanation: Target yang realistis menjaga motivasi tetap sehat tanpa menyiksa diri sendiri.
+  - question: Apa langkah sederhana untuk memulai hari dengan kondisi mental yang lebih tenang?
+    answerA: Memberi waktu sejenak untuk berdoa atau meditasi sebelum membuka ponsel
+    answerB: Langsung membaca berita negatif dan pesan kerja di tempat tidur
+    correctAnswerIndex: 0
+    explanation: Memulai pagi dengan tenang membantu pikiran lebih siap sebelum menerima rangsangan informasi luar.

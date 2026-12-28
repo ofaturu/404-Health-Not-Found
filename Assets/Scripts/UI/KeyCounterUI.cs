@@ -8,11 +8,25 @@ public class KeyCounterUI : MonoBehaviour
 
     [Header("Key Settings")]
     [SerializeField] private int targetKeys = 3;
+    [SerializeField] private bool positionAboveCoffee = true;
+    [SerializeField] private Vector2 aboveCoffeePosition = new Vector2(225f, 232f);
 
     private int lastDisplayedCount = -1;
 
     private void Start()
     {
+        if (positionAboveCoffee)
+        {
+            RectTransform rt = GetComponent<RectTransform>();
+            if (rt != null)
+            {
+                rt.anchorMin = Vector2.zero;
+                rt.anchorMax = Vector2.zero;
+                rt.pivot = new Vector2(0.5f, 0.5f);
+                rt.anchoredPosition = aboveCoffeePosition;
+            }
+        }
+
         UpdateKeyDisplay();
     }
 

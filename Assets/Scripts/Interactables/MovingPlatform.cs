@@ -33,13 +33,14 @@ public class MovingPlatform : MonoBehaviour
     private void Start()
     {
         positionA = pointA != null
-            ? pointA.position
-            : rb.position;
+            ? (Vector2)pointA.position
+            : (Vector2)transform.position;
 
         positionB = pointB != null
-            ? pointB.position
+            ? (Vector2)pointB.position
             : positionA + moveOffset;
 
+        transform.position = new Vector3(positionA.x, positionA.y, transform.position.z);
         rb.position = positionA;
 
         targetPosition = positionB;

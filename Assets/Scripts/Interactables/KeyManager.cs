@@ -47,4 +47,9 @@ public class KeyManager : MonoBehaviour
 
         return true;
     }
+
+    public void ResetAllKeys()
+    {
+        collectedKeys.Clear();
+    }
 }

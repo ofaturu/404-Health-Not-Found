@@ -12,31 +12,155 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2533771ad7e92de46a83105d5590fc22, type: 3}
   m_Name: Level1Questions
   m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionBank
-  levelName: 1
+  levelName: 1 - Kesehatan Tubuh
   questions:
-  - question: Apa tindakan yang tepat untuk mencegah penularan penyakit?
-    answerA: Menjaga kebersihan tangan
-    answerB: Mengabaikan kebersihan tangan
+  - question: Apa tindakan paling efektif untuk mencegah penyebaran kuman lewat tangan?
+    answerA: Mencuci tangan dengan sabun dan air mengalir
+    answerB: Mengelap tangan dengan tisu kering saja
     correctAnswerIndex: 0
-    explanation: Menjaga kebersihan tangan membantu mencegah penyebaran kuman dan
-      penyakit.
-  - question: Apa dampak kurang tidur bagi tubuh?
-    answerA: Meningkatkan konsentrasi
-    answerB: Menurunkan konsentrasi
+    explanation: Sabun dan air mengalir meluruhkan kotoran, minyak, serta kuman penyebab penyakit.
+  - question: Berapa lama durasi tidur malam yang dianjurkan untuk orang dewasa?
+    answerA: 3 sampai 4 jam
+    answerB: 7 sampai 9 jam
     correctAnswerIndex: 1
-    explanation: Kurang tidur dapat mengganggu konsentrasi dan kesehatan tubuh.
-  - question: Apa yang sebaiknya dilakukan ketika tubuh mengalami dehidrasi?
-    answerA: Minum air putih
-    answerB: Menghindari minum
+    explanation: Tidur 7 hingga 9 jam membantu pemulihan sel tubuh, menjaga imun, dan memulihkan energi.
+  - question: Apa dampak utama kurang tidur secara terus-menerus bagi tubuh?
+    answerA: Menurunkan konsentrasi dan daya tahan tubuh
+    answerB: Meningkatkan massa otot secara otomatis
     correctAnswerIndex: 0
-    explanation: Air membantu menggantikan cairan tubuh yang hilang.
-  - question: Berapa lama waktu tidur yang dianjurkan untuk orang dewasa setiap malam?
-    answerA: 7 sampai 9 jam
-    answerB: 2 sampai 3 jam
+    explanation: Kurang tidur mengganggu fungsi otak, fokus, serta melemahkan sistem kekebalan tubuh.
+  - question: Apa yang sebaiknya segera dilakukan saat tubuh mulai mengalami dehidrasi ringan?
+    answerA: Minum minuman bersoda manis
+    answerB: Minum air putih secukupnya
+    correctAnswerIndex: 1
+    explanation: Air putih menggantikan cairan tubuh yang hilang tanpa tambahan gula berlebih.
+  - question: Nutrisi apa yang menjadi sumber energi utama bagi tubuh?
+    answerA: Karbohidrat
+    answerB: Garam dapur
     correctAnswerIndex: 0
-    explanation: Tidur 7 hingga 9 jam membantu tubuh pulih dan menjaga daya tahan tubuh.
-  - question: Mengapa kita dianjurkan mencuci tangan dengan sabun sebelum makan?
-    answerA: Menghilangkan kuman dan bakteri penyebab penyakit
-    answerB: Membuat tangan menjadi lebih dingin
+    explanation: Karbohidrat dipecah tubuh menjadi glukosa yang digunakan sel sebagai bahan bakar utama.
+  - question: Apa fungsi utama protein bagi tubuh manusia?
+    answerA: Hanya sebagai pemanis makanan
+    answerB: Membangun dan memperbaiki jaringan tubuh
+    correctAnswerIndex: 1
+    explanation: Protein berperan penting dalam pembentukan otot, enzim, hormon, dan perbaikan sel.
+  - question: Mengapa kita dianjurkan rutin berolahraga minimal 30 menit setiap hari?
+    answerA: Menjaga kesehatan jantung dan kebugaran
+    answerB: Membuat sendi menjadi kaku
     correctAnswerIndex: 0
-    explanation: Sabun dan air mengalir efektif membersihkan kuman sebelum masuk ke tubuh.
+    explanation: Aktivitas fisik teratur melancarkan sirkulasi darah, menguatkan jantung, dan menjaga stamina.
+  - question: Apa manfaat utama vitamin C bagi kesehatan tubuh?
+    answerA: Menggantikan kebutuhan air minum
+    answerB: Membantu menjaga sistem kekebalan tubuh
+    correctAnswerIndex: 1
+    explanation: Vitamin C mendukung kerja sel imun, membantu penyerapan zat besi, dan mempercepat penyembuhan luka.
+  - question: Bagaimana cara terbaik menjaga kesehatan gigi dan mulut setiap hari?
+    answerA: Menyikat gigi dua kali sehari dengan pasta gigi berfluoride
+    answerB: Berkumur air dingin saja setelah bangun tidur
+    correctAnswerIndex: 0
+    explanation: Menyikat gigi pagi dan malam hari membersihkan plak serta mencegah gigi berlubang.
+  - question: Apa risiko mengonsumsi makanan tinggi gula secara berlebihan setiap hari?
+    answerA: Membuat tulang langsung patah
+    answerB: Meningkatkan risiko diabetes dan obesitas
+    correctAnswerIndex: 1
+    explanation: Asupan gula berlebih memicu lonjakan gula darah dan penumpukan lemak tubuh.
+  - question: Mengapa sarapan di pagi hari penting sebelum memulai aktivitas?
+    answerA: Mengisi kembali energi dan membantu fokus
+    answerB: Membuat tubuh cepat mengantuk sepanjang hari
+    correctAnswerIndex: 0
+    explanation: Sarapan memasok glukosa setelah semalaman berpuasa sehingga otak dan tubuh siap beraktivitas.
+  - question: Apa tanda umum tubuh mulai mengalami kekurangan cairan (dehidrasi)?
+    answerA: Kulit terasa lebih lembap dari biasanya
+    answerB: Bibir kering, lemas, dan urine berwarna gelap
+    correctAnswerIndex: 1
+    explanation: Kekurangan cairan mengurangi produksi urine serta membuat mulut kering dan tubuh lemas.
+  - question: Apa fungsi utama serat pangan yang terdapat pada sayur dan buah?
+    answerA: Melancarkan sistem pencernaan
+    answerB: Menggantikan fungsi kalsium pada tulang
+    correctAnswerIndex: 0
+    explanation: Serat membantu pergerakan usus, mencegah sembelit, dan menjaga kesehatan bakteri baik usus.
+  - question: Kapan waktu terbaik untuk melakukan pemanasan (warm-up)?
+    answerA: Setelah selesai mandi usai olahraga
+    answerB: Sebelum memulai olahraga inti
+    correctAnswerIndex: 1
+    explanation: Pemanasan meningkatkan suhu otot dan aliran darah sehingga mengurangi risiko cedera saat olahraga.
+  - question: Apa fungsi kalsium dan vitamin D bagi tubuh?
+    answerA: Menjaga kepadatan dan kekuatan tulang
+    answerB: Membuat rambut berubah warna
+    correctAnswerIndex: 0
+    explanation: Kalsium membentuk struktur tulang dan gigi, sedangkan vitamin D membantu penyerapannya.
+  - question: Apa akibat jika kita terlalu sering menahan buang air kecil?
+    answerA: Memperkuat kapasitas ginjal
+    answerB: Meningkatkan risiko infeksi saluran kemih
+    correctAnswerIndex: 1
+    explanation: Urine yang tertahan terlalu lama menjadi tempat berkembangnya bakteri di kandung kemih.
+  - question: Mengapa kita perlu membatasi konsumsi makanan cepat saji tinggi lemak jenuh?
+    answerA: Lemak jenuh berlebih dapat menyumbat pembuluh darah
+    answerB: Lemak jenuh membuat tubuh kekurangan oksigen seketika
+    correctAnswerIndex: 0
+    explanation: Lemak jenuh meningkatkan kolesterol jahat (LDL) yang berisiko memicu penyakit jantung.
+  - question: Berapa porsi sayur dan buah yang ideal dalam konsep Isi Piringku?
+    answerA: Seperempat bagian piring saja
+    answerB: Setengah bagian piring
+    correctAnswerIndex: 1
+    explanation: Kemenkes menganjurkan setengah piring diisi sayur dan buah, setengah lagi makanan pokok dan lauk.
+  - question: Apa manfaat berjemur di bawah sinar matahari pagi selama 10 sampai 15 menit?
+    answerA: Membantu tubuh memproduksi vitamin D
+    answerB: Menghilangkan kebutuhan minum air
+    correctAnswerIndex: 0
+    explanation: Sinar UVB matahari pagi merangsang kulit menghasilkan vitamin D untuk tulang dan imun.
+  - question: Apa bahaya mengonsumsi garam secara berlebihan dalam jangka panjang?
+    answerA: Membuat suhu tubuh turun drastis
+    answerB: Meningkatkan risiko tekanan darah tinggi (hipertensi)
+    correctAnswerIndex: 1
+    explanation: Natrium berlebih menahan cairan dalam pembuluh darah sehingga meningkatkan tekanan darah.
+  - question: Mengapa kita dianjurkan melakukan pendinginan setelah olahraga?
+    answerA: Menurunkan detak jantung secara bertahap dan mengurangi nyeri otot
+    answerB: Agar tubuh langsung berkeringat lebih banyak
+    correctAnswerIndex: 0
+    explanation: Pendinginan membantu sirkulasi darah kembali normal secara perlahan dan mencegah kram.
+  - question: Apa peran zat besi dalam darah manusia?
+    answerA: Membantu membekukan makanan di lambung
+    answerB: Membantu membentuk hemoglobin untuk mengangkut oksigen
+    correctAnswerIndex: 1
+    explanation: Hemoglobin membawa oksigen dari paru-paru ke seluruh jaringan tubuh dan mencegah anemia.
+  - question: Kebiasaan mana yang membantu menjaga kualitas tidur malam lebih nyenyak?
+    answerA: Menghindari kafein dan layar gawai menjelang tidur
+    answerB: Minum kopi kental tepat sebelum tidur
+    correctAnswerIndex: 0
+    explanation: Kafein dan cahaya biru layar menghambat produksi hormon melatonin yang mengatur rasa kantuk.
+  - question: Apa manfaat menjaga berat badan ideal bagi kesehatan tubuh?
+    answerA: Membuat tubuh tidak memerlukan nutrisi lagi
+    answerB: Mengurangi beban kerja jantung dan sendi
+    correctAnswerIndex: 1
+    explanation: Berat badan seimbang menurunkan risiko penyakit metabolik, hipertensi, dan nyeri sendi.
+  - question: Mengapa kita harus mengunyah makanan dengan baik sebelum menelannya?
+    answerA: Mempercepat kerja lambung dan memaksimalkan penyerapan nutrisi
+    answerB: Mengubah protein menjadi air
+    correctAnswerIndex: 0
+    explanation: Enzim air liur dan pengunyahan halus meringankan kerja saluran cerna.
+  - question: Apa yang terjadi jika tubuh kekurangan elektrolit setelah berkeringat berat?
+    answerA: Penglihatan menjadi jauh lebih tajam
+    answerB: Otot mudah mengalami kram dan tubuh lemas
+    correctAnswerIndex: 1
+    explanation: Elektrolit mengatur kontraksi otot dan keseimbangan cairan tubuh.
+  - question: Manakah pilihan camilan yang lebih menyehatkan di sela waktu kerja?
+    answerA: Buah potong segar atau kacang panggang tanpa garam berlebih
+    answerB: Keripik kentang tinggi MSG dan gorengan
+    correctAnswerIndex: 0
+    explanation: Buah dan kacang menyediakan vitamin, serat, serta lemak sehat tanpa beban natrium berlebih.
+  - question: Mengapa mandi secara teratur penting untuk kesehatan kulit?
+    answerA: Menghilangkan seluruh lapisan pelindung kulit secara permanen
+    answerB: Mengangkat keringat, kotoran, dan bakteri penyebab iritasi
+    correctAnswerIndex: 1
+    explanation: Kebersihan kulit mencegah penyumbatan pori, jamur, dan infeksi kulit ringan.
+  - question: Apa dampak buruk merokok terhadap kesehatan fisik?
+    answerA: Merusak paru-paru dan mempersempit pembuluh darah
+    answerB: Memperbesar kapasitas paru-paru
+    correctAnswerIndex: 0
+    explanation: Zat beracun dalam rokok merusak jaringan paru serta memicu penyakit jantung dan stroke.
+  - question: Bagaimana cara sederhana memeriksa apakah tubuh cukup terhidrasi?
+    answerA: Menimbang berat badan setiap 5 menit
+    answerB: Melihat warna urine yang jernih hingga kuning pucat
+    correctAnswerIndex: 1
+    explanation: Warna urine yang kuning pucat menandakan cairan tubuh cukup, sedangkan kuning pekat tanda kurang minum.

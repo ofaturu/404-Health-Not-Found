@@ -11,7 +11,7 @@ public class MainMenuController : MonoBehaviour
     // ==========================================
 
     [Header("Scene Settings")]
-    [SerializeField] private string firstLevelScene = "level1";
+    [SerializeField] private string firstLevelScene = "IntroStory";
 
 
     // ==========================================
@@ -780,6 +780,11 @@ public class MainMenuController : MonoBehaviour
 
     private string GetTargetLevelScene()
     {
+        if (!string.IsNullOrEmpty(firstLevelScene) &&
+            Application.CanStreamedLevelBeLoaded(firstLevelScene))
+            return firstLevelScene;
+
+        if (Application.CanStreamedLevelBeLoaded("IntroStory")) return "IntroStory";
         if (Application.CanStreamedLevelBeLoaded("level1")) return "level1";
         if (Application.CanStreamedLevelBeLoaded("Level1")) return "Level1";
         return firstLevelScene;

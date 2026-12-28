@@ -8,6 +8,11 @@ public class PortalInteraction : MonoBehaviour
     [SerializeField] private string nextSceneName = "Level3";
     [SerializeField] private KeyCode interactionKey = KeyCode.E;
 
+    [Header("Visual & Prompt")]
+    [SerializeField] private string customPromptText = "";
+    [SerializeField] private bool applyPortalTint = false;
+    [SerializeField] private Color portalTint = Color.white;
+
     [Header("UI Settings")]
     [SerializeField] private GameObject interactionUI;
     [SerializeField] private TMP_Text promptText;
@@ -16,6 +21,13 @@ public class PortalInteraction : MonoBehaviour
 
     private void Start()
     {
+        if (applyPortalTint)
+        {
+            SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+            if (sr != null)
+                sr.color = portalTint;
+        }
+
         if (interactionUI != null)
         {
             interactionUI.SetActive(false);
@@ -23,7 +35,9 @@ public class PortalInteraction : MonoBehaviour
 
         if (promptText != null)
         {
-            promptText.text = "Tekan E untuk masuk portal";
+            promptText.text = string.IsNullOrWhiteSpace(customPromptText)
+                ? "Tekan E untuk masuk portal"
+                : customPromptText;
         }
     }
 
